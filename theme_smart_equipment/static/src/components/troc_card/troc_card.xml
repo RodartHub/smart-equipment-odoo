@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.TrocCard">
+        <div class="o_tse_card h-100">
+            <h5 t-if="props.title" class="mb-2" t-esc="props.title"/>
+            <t t-slot="default"/>
+        </div>
+    </t>
+</templates>

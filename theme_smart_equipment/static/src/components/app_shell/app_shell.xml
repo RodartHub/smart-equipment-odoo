@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.AppShell">
+        <div class="o_tse_app">
+            <header class="o_tse_header">
+                <div class="d-flex align-items-center flex-grow-1 me-2">
+                    <span class="o_tse_header__brand" t-esc="appTitle"/>
+                    <t t-if="isAmbassador and state.store">
+                        <select t-if="hasMultipleStores"
+                                class="form-select form-select-sm o_tse_header__store-select ms-2"
+                                t-att-disabled="state.switchingStore"
+                                t-att-value="state.store.id"
+                                t-on-change="onStoreChange">
+                            <option t-foreach="state.stores" t-as="s" t-key="s.id"
+                                    t-att-value="s.id"
+                                    t-att-selected="s.id === state.store.id"
+                                    t-esc="s.display_name"/>
+                        </select>
+                        <span t-else="" class="o_tse_header__store" t-esc="storeLabel"/>
+                    </t>
+                </div>
+                <PortalSearch t-if="!state.loading"
+                              onSelectEquipment.bind="openEquipmentDetail"
+                              onSelectRma.bind="openRmaDetail"/>
+                <UserMenu userName="state.userName"
+                          languages="props.languages"
+                          currentLang="props.currentLang or state.lang"/>
+            </header>
+            <OfflineBanner/>
+            <PortalNav t-if="!state.loading and (isAmbassador or isSupport)"
+                       tabs="navTabs"
+                       activeTab="state.activeTab"
+                       badges="state.badges"
+                       onTabSelect.bind="selectTab"/>
+            <main class="o_tse_main">
+                <TrocLoading t-if="state.loading"/>
+                <AmbassadorApp t-elif="isAmbassador"
+                               activeTab="state.activeTab"
+                               detail="state.detail"
+                               role="state.role"
+                               onOpenEquipment.bind="openEquipmentDetail"
+                               onOpenRma.bind="openRmaDetail"
+                               onBack.bind="backFromDetail"
+                               onNavigate.bind="navigateFromHome"
+                               onRmaRefresh.bind="loadBadges"/>
+                <SupportApp t-elif="isSupport"
+                            activeTab="state.activeTab"
+                            detail="state.detail"
+                            role="state.role"
+                            queueFilter="state.queueFilter"
+                            onOpenRma.bind="openRmaDetail"
+                            onBack.bind="backFromDetail"
+                            onNavigate.bind="navigateFromHome"
+                            onRmaAction.bind="onRmaAction"/>
+                <div t-else="" class="alert alert-warning" t-esc="accessDeniedMessage"/>
+            </main>
+        </div>
+    </t>
+</templates>

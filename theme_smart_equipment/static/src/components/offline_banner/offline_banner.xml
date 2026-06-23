@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.OfflineBanner">
+        <div t-if="state.offline" class="o_tse_offline_banner alert alert-warning mb-0" role="alert">
+            <i class="fa fa-wifi me-2"/>
+            <t t-esc="message"/>
+        </div>
+    </t>
+</templates>

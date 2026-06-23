@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.SupportKanban">
+        <div class="o_tse_kanban">
+            <div t-foreach="kanbanStages" t-as="stage" t-key="stage" class="o_tse_kanban__column">
+                <div class="o_tse_kanban__header">
+                    <TrocStatusChip label="stageLabel(stage)" variant="stage" kind="'stage'"/>
+                    <span class="badge bg-secondary ms-1" t-esc="ticketsForStage(stage).length"/>
+                </div>
+                <button t-foreach="ticketsForStage(stage)" t-as="ticket" t-key="ticket.id"
+                        type="button" class="o_tse_kanban__card"
+                        t-on-click="() => props.onSelect(ticket)">
+                    <strong t-esc="ticket.name"/>
+                        <div class="small text-muted mt-1">
+                            <t t-esc="ticket.lot_name"/> · <t t-esc="storePrefix"/><t t-esc="ticket.store_number"/>
+                        </div>
+                </button>
+            </div>
+        </div>
+    </t>
+</templates>

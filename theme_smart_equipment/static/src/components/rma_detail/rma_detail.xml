@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.RmaDetail">
+        <div class="o_tse_rma_detail">
+            <button type="button" class="btn btn-link ps-0 mb-2" t-on-click="props.onBack">
+                <i class="fa fa-arrow-left"/> <t t-esc="backLabel"/>
+            </button>
+            <TrocLoading t-if="state.loading" skeleton="true"/>
+            <t t-elif="state.ticket">
+                <TrocCard title="state.ticket.name">
+                    <p class="mb-1"><strong t-esc="serialLabel"/> <t t-esc="state.ticket.lot_name"/></p>
+                    <p class="mb-1"><strong t-esc="storeLabel"/> #<t t-esc="state.ticket.store_number"/></p>
+                    <p class="mb-1"><strong t-esc="failureLabelText"/> <t t-esc="failureLabel(state.ticket)"/></p>
+                    <p t-if="state.ticket.description" class="mb-2 text-muted" t-esc="state.ticket.description"/>
+                    <TrocStatusChip label="stageLabel(state.ticket)"
+                                    variant="state.ticket.stage"
+                                    kind="'stage'"/>
+                    <RmaActionPanel t-if="isSupport and state.ticket.stage !== 'closed' and (state.ticket.can_act or state.ticket.can_claim)"
+                                    ticket="state.ticket"
+                                    showClaim="state.ticket.can_claim"
+                                    onAction.bind="onPanelAction"/>
+                </TrocCard>
+                <h4 class="mt-4 mb-3" t-esc="timelineTitle"/>
+                <TrocEmptyState t-if="!state.timeline.length"
+                                title="emptyTimelineTitle"
+                                message="emptyTimelineMessage"/>
+                <div t-else="" class="o_tse_timeline">
+                    <div t-foreach="state.timeline" t-as="event" t-key="event_index"
+                         class="o_tse_timeline__item">
+                        <div class="o_tse_timeline__date small text-muted" t-esc="event.date"/>
+                        <div class="o_tse_timeline__body" t-esc="event.body"/>
+                    </div>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>

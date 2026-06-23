@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_kiosk_x1" model="product.product">
+        <field name="name">Smart Kiosk Unit X1</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="True"/>
+        <field name="tracking">serial</field>
+        <field name="list_price">2500.0</field>
+    </record>
+
+    <record id="program_tcl_walmart" model="troc.retail.program">
+        <field name="name">TCL Mobile @ Walmart Q2</field>
+        <field name="brand">TCL Mobile</field>
+        <field name="retailer">Walmart</field>
+        <field name="state">active</field>
+        <field name="date_start" eval="False"/>
+    </record>
+
+    <record id="store_474" model="troc.store">
+        <field name="name">Walmart Supercenter Dallas</field>
+        <field name="store_number">474</field>
+        <field name="program_id" ref="program_tcl_walmart"/>
+    </record>
+
+    <record id="store_1201" model="troc.store">
+        <field name="name">Walmart Supercenter Houston</field>
+        <field name="store_number">1201</field>
+        <field name="program_id" ref="program_tcl_walmart"/>
+    </record>
+
+    <record id="store_892" model="troc.store">
+        <field name="name">Walmart Supercenter Austin</field>
+        <field name="store_number">892</field>
+        <field name="program_id" ref="program_tcl_walmart"/>
+    </record>
+
+    <record id="lot_sn_tcl_001" model="stock.lot">
+        <field name="name">SN-TCL-001</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_002" model="stock.lot">
+        <field name="name">SN-TCL-002</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_003" model="stock.lot">
+        <field name="name">SN-TCL-003</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_004" model="stock.lot">
+        <field name="name">SN-TCL-004</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_005" model="stock.lot">
+        <field name="name">SN-TCL-005</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <function model="troc.store" name="_load_demo_inventory"/>
+
+    <record id="partner_ambassador474" model="res.partner">
+        <field name="name">Ambassador Store 474</field>
+        <field name="email">ambassador474@demo.troc</field>
+    </record>
+    <record id="user_ambassador474" model="res.users">
+        <field name="name">Ambassador Store 474</field>
+        <field name="login">ambassador474@demo.troc</field>
+        <field name="partner_id" ref="partner_ambassador474"/>
+        <field name="groups_id" eval="[(6, 0, [ref('base.group_portal'), ref('troc_field_equipment.group_troc_ambassador')])]"/>
+    </record>
+
+    <record id="partner_ambassador1201" model="res.partner">
+        <field name="name">Ambassador Store 1201</field>
+        <field name="email">ambassador1201@demo.troc</field>
+    </record>
+    <record id="user_ambassador1201" model="res.users">
+        <field name="name">Ambassador Store 1201</field>
+        <field name="login">ambassador1201@demo.troc</field>
+        <field name="partner_id" ref="partner_ambassador1201"/>
+        <field name="groups_id" eval="[(6, 0, [ref('base.group_portal'), ref('troc_field_equipment.group_troc_ambassador')])]"/>
+    </record>
+
+    <record id="partner_support" model="res.partner">
+        <field name="name">T-ROC Support</field>
+        <field name="email">support@demo.troc</field>
+    </record>
+    <record id="user_support" model="res.users">
+        <field name="name">T-ROC Support</field>
+        <field name="login">support@demo.troc</field>
+        <field name="partner_id" ref="partner_support"/>
+        <field name="groups_id" eval="[(6, 0, [
+            ref('base.group_portal'),
+            ref('troc_field_equipment.group_troc_support'),
+        ])]"/>
+    </record>
+
+    <record id="store_474" model="troc.store">
+        <field name="ambassador_user_ids" eval="[(4, ref('user_ambassador474'))]"/>
+    </record>
+    <record id="store_1201" model="troc.store">
+        <field name="ambassador_user_ids" eval="[(4, ref('user_ambassador1201'))]"/>
+    </record>
+
+    <record id="user_ambassador474" model="res.users">
+        <field name="troc_active_store_id" ref="store_474"/>
+    </record>
+    <record id="user_ambassador1201" model="res.users">
+        <field name="troc_active_store_id" ref="store_1201"/>
+    </record>
+
+    <record id="demo_rma_ticket" model="helpdesk.ticket">
+        <field name="name">RMA: SN-TCL-005</field>
+        <field name="team_id" ref="helpdesk_team_troc"/>
+        <field name="description">Demo unit in repair — screen flickering.</field>
+        <field name="troc_is_rma" eval="True"/>
+        <field name="troc_lot_id" ref="lot_sn_tcl_005"/>
+        <field name="troc_store_id" ref="store_474"/>
+        <field name="troc_failure_type">screen</field>
+        <field name="troc_rma_stage">under_repair</field>
+    </record>
+</odoo>

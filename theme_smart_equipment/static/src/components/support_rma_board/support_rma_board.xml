@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.RmaActionPanel">
+        <div class="o_tse_action_bar">
+            <button t-if="canClaim" type="button" class="btn btn-outline-primary btn-sm"
+                    t-att-disabled="state.loading"
+                    t-on-click="onClaim"
+                    t-esc="claimLabel"/>
+            <button t-if="canAct and stage === 'new'" type="button" class="btn btn-primary btn-sm"
+                    t-att-disabled="state.loading"
+                    t-on-click="onApprove"
+                    t-esc="approveLabel"/>
+            <button t-if="canAct and (stage === 'approved' or stage === 'in_transit')" type="button"
+                    class="btn btn-primary btn-sm" t-att-disabled="state.loading"
+                    t-on-click="() => this.runAction('portal_action_mark_received')"
+                    t-esc="markReceivedLabel"/>
+            <button t-if="canAct and stage === 'received'" type="button" class="btn btn-primary btn-sm"
+                    t-att-disabled="state.loading"
+                    t-on-click="() => this.runAction('portal_action_start_repair')"
+                    t-esc="startRepairLabel"/>
+            <button t-if="canAct and stage === 'under_repair'" type="button" class="btn btn-primary btn-sm"
+                    t-att-disabled="state.loading"
+                    t-on-click="() => this.runAction('portal_action_mark_ready')"
+                    t-esc="markReadyLabel"/>
+            <button t-if="canAct and stage === 'ready'" type="button" class="btn btn-success btn-sm"
+                    t-att-disabled="state.loading"
+                    t-on-click="openRedeploy"
+                    t-esc="redeployLabel"/>
+            <button t-if="canAct and stage === 'redeployed'" type="button" class="btn btn-secondary btn-sm"
+                    t-att-disabled="state.loading"
+                    t-on-click="onClose"
+                    t-esc="closeLabel"/>
+        </div>
+    </t>
+
+    <t t-name="theme_smart_equipment.SupportRmaBoard">
+        <div class="o_tse_support_board">
+            <div class="o_tse_filters_bar mb-3">
+                <input type="search" class="form-control form-control-sm"
+                       t-att-placeholder="searchPlaceholder"
+                       t-att-value="state.filters.q"
+                       t-on-change="(ev) => this.onFilterChange('q', ev)"/>
+                <select class="form-select form-select-sm"
+                        t-on-change="(ev) => this.onFilterChange('stage', ev)">
+                    <option t-foreach="stageFilterOptions" t-as="opt" t-key="opt.value"
+                            t-att-value="opt.value"
+                            t-att-selected="opt.value === state.filters.stage"
+                            t-esc="opt.label"/>
+                </select>
+                <select class="form-select form-select-sm"
+                        t-on-change="(ev) => this.onFilterChange('failure_type', ev)">
+                    <option t-foreach="failureFilterOptions" t-as="opt" t-key="opt.value"
+                            t-att-value="opt.value"
+                            t-att-selected="opt.value === state.filters.failure_type"
+                            t-esc="opt.label"/>
+                </select>
+                <div class="btn-group btn-group-sm">
+                    <button type="button"
+                            t-att-class="state.view === 'list' ? 'btn btn-primary' : 'btn btn-outline-primary'"
+                            t-on-click="() => this.setView('list')"
+                            t-esc="listViewLabel"/>
+                    <button type="button"
+                            t-att-class="state.view === 'kanban' ? 'btn btn-primary' : 'btn btn-outline-primary'"
+                            t-on-click="() => this.setView('kanban')"
+                            t-esc="kanbanViewLabel"/>
+                </div>
+                <button type="button" class="btn btn-sm btn-outline-secondary"
+                        t-att-disabled="refresh.state.refreshing"
+                        t-on-click="refresh.refresh">
+                    <i class="fa fa-refresh"/>
+                </button>
+            </div>
+            <TrocLoading t-if="state.loading" skeleton="true"/>
+            <t t-elif="!state.tickets.length">
+                <TrocEmptyState title="emptyTitle"
+                                message="emptyMessage"
+                                icon="emptyIcon"/>
+                <button t-if="hasActiveFilters" type="button" class="btn btn-link"
+                        t-on-click="clearFilters"
+                        t-esc="clearFiltersLabel"/>
+            </t>
+            <SupportKanban t-elif="state.view === 'kanban' and state.tickets.length"
+                           tickets="state.tickets"
+                           onSelect.bind="selectTicket"/>
+            <div t-elif="state.tickets.length" class="o_tse_ticket_list">
+                <div t-foreach="state.tickets" t-as="ticket" t-key="ticket.id"
+                     class="o_tse_ticket_item">
+                    <button type="button" class="o_tse_ticket_item__main w-100 text-start border-0 bg-transparent p-0"
+                            t-on-click="() => this.selectTicket(ticket)">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <strong t-esc="ticket.name"/>
+                            <div class="d-flex align-items-center gap-2">
+                                <span t-if="!isMyCases" class="badge text-bg-secondary small"
+                                      t-esc="assignmentLabel(ticket)"/>
+                                <TrocStatusChip label="stageLabel(ticket)"
+                                                variant="ticket.stage"
+                                                kind="'stage'"/>
+                            </div>
+                        </div>
+                        <div class="small mt-1 text-muted">
+                            <t t-esc="ticket.lot_name"/> · Store #<t t-esc="ticket.store_number"/>
+                        </div>
+                    </button>
+                    <button t-if="!isMyCases and ticket.can_claim" type="button"
+                            class="btn btn-sm btn-outline-primary mt-2"
+                            t-on-click="(ev) => this.claimTicket(ev, ticket)"
+                            t-esc="claimLabel"/>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>

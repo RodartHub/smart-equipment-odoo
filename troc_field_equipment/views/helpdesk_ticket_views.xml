@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_helpdesk_ticket_form_troc" model="ir.ui.view">
+        <field name="name">helpdesk.ticket.form.troc</field>
+        <field name="model">helpdesk.ticket</field>
+        <field name="inherit_id" ref="helpdesk.helpdesk_ticket_view_form"/>
+        <field name="arch" type="xml">
+            <header position="inside">
+                <button name="action_troc_approve" string="Approve RMA" type="object"
+                        class="btn-primary" invisible="not troc_is_rma or troc_rma_stage != 'new'"
+                        groups="troc_field_equipment.group_troc_manager,troc_field_equipment.group_troc_support"/>
+                <button name="action_troc_mark_received" string="Mark Received" type="object"
+                        invisible="not troc_is_rma or troc_rma_stage not in ('approved', 'in_transit')"
+                        groups="troc_field_equipment.group_troc_manager,troc_field_equipment.group_troc_support"/>
+                <button name="action_troc_start_repair" string="Start Repair" type="object"
+                        invisible="not troc_is_rma or troc_rma_stage != 'received'"
+                        groups="troc_field_equipment.group_troc_manager,troc_field_equipment.group_troc_support"/>
+                <button name="action_troc_mark_ready" string="Mark Ready" type="object"
+                        invisible="not troc_is_rma or troc_rma_stage != 'under_repair'"
+                        groups="troc_field_equipment.group_troc_manager,troc_field_equipment.group_troc_support"/>
+                <button name="action_troc_close" string="Close RMA" type="object"
+                        invisible="not troc_is_rma or troc_rma_stage != 'redeployed'"
+                        groups="troc_field_equipment.group_troc_manager,troc_field_equipment.group_troc_support"/>
+            </header>
+            <div name="button_box" position="inside">
+                <button name="action_view_troc_pickings" type="object"
+                        class="oe_stat_button" icon="fa-truck"
+                        invisible="troc_picking_count == 0">
+                    <field name="troc_picking_count" widget="statinfo" string="Transfers"/>
+                </button>
+            </div>
+            <field name="tag_ids" position="after">
+                <field name="troc_is_rma" invisible="1"/>
+                <field name="troc_rma_stage" widget="badge" invisible="not troc_is_rma"/>
+                <field name="troc_lot_id" invisible="not troc_is_rma"/>
+                <field name="troc_store_id" invisible="not troc_is_rma"/>
+                <field name="troc_program_id" invisible="not troc_is_rma"/>
+                <field name="troc_failure_type" invisible="not troc_is_rma"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="view_helpdesk_ticket_tree_troc" model="ir.ui.view">
+        <field name="name">helpdesk.ticket.tree.troc</field>
+        <field name="model">helpdesk.ticket</field>
+        <field name="inherit_id" ref="helpdesk.helpdesk_tickets_view_tree"/>
+        <field name="arch" type="xml">
+            <field name="name" position="after">
+                <field name="troc_rma_stage" optional="show" widget="badge"/>
+                <field name="troc_store_id" optional="show"/>
+                <field name="troc_lot_id" optional="hide"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="action_troc_rma_tickets" model="ir.actions.act_window">
+        <field name="name">RMA Tickets</field>
+        <field name="res_model">helpdesk.ticket</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="domain">[('troc_is_rma', '=', True)]</field>
+        <field name="context">{'default_troc_is_rma': True}</field>
+    </record>
+</odoo>

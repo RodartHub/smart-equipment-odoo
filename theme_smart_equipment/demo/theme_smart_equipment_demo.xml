@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="website_smart_equipment" model="website">
+            <field name="name">Smart Equipment</field>
+            <field name="domain">smart.equipment.localhost</field>
+            <field name="sequence">15</field>
+            <field name="language_ids" eval="[(6, 0, [ref('base.lang_en'), ref('base.lang_es')])]"/>
+            <field name="default_lang_id" ref="base.lang_en"/>
+            <field name="theme_id" ref="base.module_theme_smart_equipment"/>
+        </record>
+    </data>
+</odoo>

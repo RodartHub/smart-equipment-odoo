@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_users_form_troc" model="ir.ui.view">
+        <field name="name">res.users.form.troc</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='preferences']" position="after">
+                <page string="T-ROC Field Ops" name="troc_field_ops">
+                    <group>
+                        <group string="Portal Role">
+                            <field name="troc_role_ambassador"
+                                   help="Portal access for field ambassadors (/my/troc)."/>
+                            <field name="troc_role_support"
+                                   help="Portal access for the RMA support queue (/my/troc/support)."/>
+                        </group>
+                        <group string="Ambassador Stores" invisible="not troc_role_ambassador">
+                            <field name="troc_store_ids" widget="many2many_tags"
+                                   options="{'no_create': True}"
+                                   help="Retail stores this ambassador can access in the portal."/>
+                            <field name="troc_active_store_id"
+                                   options="{'no_create': True}"
+                                   help="Default store shown in the portal (can be switched in the app)."/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

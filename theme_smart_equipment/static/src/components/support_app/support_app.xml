@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.SupportApp">
+        <div class="o_tse_support_app">
+            <t t-if="props.detail">
+                <RmaDetail ticketId="props.detail.id"
+                           role="props.role"
+                           onBack.bind="props.onBack"
+                           onAction.bind="props.onRmaAction"/>
+            </t>
+            <t t-else="">
+                <HomeDashboard t-if="props.activeTab === 'home'"
+                               role="props.role"
+                               onNavigate.bind="props.onNavigate"/>
+                <SupportRmaBoard t-elif="props.activeTab === 'queue'"
+                                 mode="'queue'"
+                                 initialFilter="props.queueFilter"
+                                 onSelect.bind="props.onOpenRma"
+                                 onAction.bind="props.onRmaAction"/>
+                <SupportRmaBoard t-elif="props.activeTab === 'my_cases'"
+                                 mode="'my_cases'"
+                                 onSelect.bind="props.onOpenRma"
+                                 onAction.bind="props.onRmaAction"/>
+                <ClosedRmaList t-elif="props.activeTab === 'history'"
+                               onSelect.bind="props.onOpenRma"/>
+            </t>
+        </div>
+    </t>
+</templates>

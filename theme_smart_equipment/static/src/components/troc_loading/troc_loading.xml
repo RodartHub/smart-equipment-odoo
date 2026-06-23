@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.TrocLoading">
+        <div class="o_tse_loading">
+            <t t-if="props.skeleton">
+                <div class="o_tse_skeleton w-100"/>
+                <div class="o_tse_skeleton w-75"/>
+                <div class="o_tse_skeleton w-50"/>
+            </t>
+            <t t-else="">
+                <span class="spinner-border text-primary" role="status"/>
+                <span t-esc="loadingMessage"/>
+            </t>
+        </div>
+    </t>
+</templates>

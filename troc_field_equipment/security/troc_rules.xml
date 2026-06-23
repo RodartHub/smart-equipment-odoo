@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Ambassador: allowed stores and active store scope -->
+    <record id="rule_troc_store_ambassador" model="ir.rule">
+        <field name="name">T-ROC Store: ambassador stores</field>
+        <field name="model_id" ref="model_troc_store"/>
+        <field name="domain_force">[('id', 'in', user.troc_store_ids.ids)]</field>
+        <field name="groups" eval="[(4, ref('group_troc_ambassador'))]"/>
+    </record>
+
+    <record id="rule_stock_lot_ambassador" model="ir.rule">
+        <field name="name">Equipment: ambassador active store lots</field>
+        <field name="model_id" ref="stock.model_stock_lot"/>
+        <field name="domain_force">[('troc_current_store_id', '=', user.troc_active_store_id.id)]</field>
+        <field name="groups" eval="[(4, ref('group_troc_ambassador'))]"/>
+    </record>
+
+    <record id="rule_helpdesk_ticket_ambassador" model="ir.rule">
+        <field name="name">RMA: ambassador active store tickets</field>
+        <field name="model_id" ref="helpdesk.model_helpdesk_ticket"/>
+        <field name="domain_force">[('troc_store_id', '=', user.troc_active_store_id.id)]</field>
+        <field name="groups" eval="[(4, ref('group_troc_ambassador'))]"/>
+    </record>
+
+    <!-- Support: all RMA tickets -->
+    <record id="rule_helpdesk_ticket_support" model="ir.rule">
+        <field name="name">RMA: support all tickets</field>
+        <field name="model_id" ref="helpdesk.model_helpdesk_ticket"/>
+        <field name="domain_force">[('troc_is_rma', '=', True), ('troc_company_id', 'in', company_ids)]</field>
+        <field name="groups" eval="[(4, ref('group_troc_support'))]"/>
+    </record>
+
+    <record id="rule_stock_lot_support" model="ir.rule">
+        <field name="name">Equipment: support program lots</field>
+        <field name="model_id" ref="stock.model_stock_lot"/>
+        <field name="domain_force">[('troc_program_id', '!=', False)]</field>
+        <field name="groups" eval="[(4, ref('group_troc_support'))]"/>
+    </record>
+
+    <record id="rule_troc_store_support" model="ir.rule">
+        <field name="name">T-ROC Store: support read all</field>
+        <field name="model_id" ref="model_troc_store"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_troc_support'))]"/>
+        <field name="perm_read" eval="True"/>
+        <field name="perm_write" eval="False"/>
+        <field name="perm_create" eval="False"/>
+        <field name="perm_unlink" eval="False"/>
+    </record>
+</odoo>

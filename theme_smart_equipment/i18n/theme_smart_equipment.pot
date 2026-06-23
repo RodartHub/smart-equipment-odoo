@@ -1,0 +1,752 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* theme_smart_equipment
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-10 20:12+0000\n"
+"PO-Revision-Date: 2026-06-10 20:12+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/app_shell/app_shell.js:0
+msgid "Access denied."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Action completed."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Action failed."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_detail/rma_detail.js:0
+msgid "Activity"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+msgid "All failures"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+msgid "All stages"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Approve"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Approve RMA"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Approve this RMA and create the return picking?"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Approved"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/equipment_detail/equipment_detail.js:0
+#: code:addons/theme_smart_equipment/static/src/components/rma_detail/rma_detail.js:0
+msgid "Back"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "Back to sign in"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/confirm_dialog/confirm_dialog.js:0
+#: code:addons/theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Cancel"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Clear filters"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Close"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Close RMA"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Close this RMA ticket? This cannot be undone."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Closed"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/closed_rma_list/closed_rma_list.js:0
+msgid "Closed RMAs"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/closed_rma_list/closed_rma_list.js:0
+msgid "Completed RMA requests will appear here."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/confirm_dialog/confirm_dialog.js:0
+msgid "Confirm"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Confirm Redeploy"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "Confirm password"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Connectivity"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-python
+#: code:addons/theme_smart_equipment/controllers/auth.py:0
+msgid "Could not reset your password"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/theme_controls/theme_controls.js:0
+#: code:addons/theme_smart_equipment/static/src/components/user_menu/user_menu.js:0
+msgid "Dark mode"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Decommissioned"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Describe the issue..."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Description"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_login
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "Email"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/portal_nav/portal_nav.js:0
+msgid "Equipment"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Failed to create RMA."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Failure Type"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_detail/rma_detail.xml:0
+msgid "Failure:"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.portal_my_home_troc
+msgid "Field equipment dashboard and RMA requests"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_login
+msgid "Field portal sign in"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_login
+msgid "Forgot password?"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model:ir.model,name:theme_smart_equipment.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/portal_nav/portal_nav.js:0
+msgid "History"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/portal_nav/portal_nav.js:0
+msgid "Home"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "In Repair"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "In Store"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "In Transit"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "In Warehouse"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Kanban"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/theme_controls/theme_controls.js:0
+#: code:addons/theme_smart_equipment/static/src/components/user_menu/user_menu.js:0
+msgid "Language"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/theme_controls/theme_controls.js:0
+#: code:addons/theme_smart_equipment/static/src/components/user_menu/user_menu.js:0
+msgid "Light mode"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "List"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/troc_loading/troc_loading.js:0
+msgid "Loading..."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/user_menu/user_menu.js:0
+msgid "Log out"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.portal_my_home_troc
+msgid "Manage break/fix tickets and redeploy equipment"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Mark Ready"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Mark Received"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/my_rma_list/my_rma_list.js:0
+msgid "My RMA Requests"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "New"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/app_shell/app_shell.js:0
+msgid "New RMA activity in queue."
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "New password"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "No Power"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/my_rma_list/my_rma_list.js:0
+msgid "No RMA requests yet."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/my_rma_list/my_rma_list.js:0
+msgid "No RMAs yet"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_detail/rma_detail.js:0
+msgid "No activity"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_detail/rma_detail.js:0
+msgid "No activity recorded yet."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/closed_rma_list/closed_rma_list.js:0
+msgid "No closed RMAs"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/offline_banner/offline_banner.js:0
+msgid "No connection. Check your network and try again."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "No equipment"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "No equipment assigned to your store."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-python
+#: code:addons/theme_smart_equipment/controllers/auth.py:0
+msgid "No login provided."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "No open RMA tickets."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/portal_search/portal_search.js:0
+msgid "No results"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "No tickets match your filters."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.xml:0
+msgid "Oldest New RMA"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-python
+#: code:addons/theme_smart_equipment/controllers/auth.py:0
+msgid ""
+"Only employees can access this database. Please contact the administrator."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+#: code:addons/theme_smart_equipment/static/src/components/equipment_detail/equipment_detail.xml:0
+msgid "Open RMA:"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.xml:0
+msgid "Open RMAs"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Other"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.js:0
+msgid "Overview"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_login
+msgid "Password"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/user_menu/user_menu.js:0
+msgid "Password & Security"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-python
+#: code:addons/theme_smart_equipment/controllers/auth.py:0
+msgid "Password reset instructions sent to your email"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/portal_nav/portal_nav.xml:0
+msgid "Portal navigation"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/hooks/use_portal_refresh.js:0
+msgid "Pull to refresh"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/portal_nav/portal_nav.js:0
+msgid "Queue"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.xml:0
+msgid "Queue Total"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Queue empty"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/equipment_detail/equipment_detail.js:0
+msgid "RMA History"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.portal_my_home_troc
+msgid "RMA Support"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "RMA submitted successfully."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/portal_nav/portal_nav.js:0
+msgid "RMAs"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Ready"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Ready for Redeploy"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Received"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "Recover your account"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Redeploy"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Redeploy Equipment"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Redeploy failed."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Redeployed"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/hooks/use_portal_refresh.js:0
+msgid "Refresh"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "Report Issue"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Report Issue — %s"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+msgid "Screen"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Screen Issue"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+msgid "Search serial..."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/portal_search/portal_search.js:0
+msgid "Search serials or RMAs..."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Select a target store."
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "Send reset link"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_detail/rma_detail.xml:0
+msgid "Serial:"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "Set new password"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_login
+msgid "Sign in"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/app_shell/app_shell.js:0
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.portal_my_home_troc
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_auth_page_layout
+msgid "Smart Equipment"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Start Repair"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/app_shell/app_shell.js:0
+msgid "Store #%s"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_detail/rma_detail.xml:0
+msgid "Store:"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Submit RMA"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-python
+#: code:addons/theme_smart_equipment/controllers/auth.py:0
+msgid "Suspicious activity detected by Google reCaptcha."
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Target Store"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model:ir.model,name:theme_smart_equipment.model_theme_utils
+msgid "Theme Utils"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+#: code:addons/theme_smart_equipment/static/src/components/troc_utils.js:0
+msgid "Under Repair"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-python
+#: code:addons/theme_smart_equipment/controllers/auth.py:0
+msgid "Wrong login/password"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.xml:0
+msgid "h"
+msgstr ""
+
+#. module: theme_smart_equipment
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_login
+#: model_terms:theme.ir.ui.view,arch:theme_smart_equipment.tse_reset_password
+msgid "your@email.com"
+msgstr ""
+
+#. module: theme_smart_equipment
+#. odoo-javascript
+#: code:addons/theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml:0
+msgid "· Store #"
+msgstr ""

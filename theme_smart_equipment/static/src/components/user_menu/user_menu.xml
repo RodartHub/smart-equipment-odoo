@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.UserMenu">
+        <div class="o_tse_user_menu dropdown">
+            <button type="button" class="o_tse_user_menu__toggle btn btn-sm"
+                    t-on-click="toggleMenu"
+                    t-att-aria-expanded="state.open">
+                <span class="o_tse_user_menu__avatar" t-esc="initials"/>
+                <span t-if="props.userName" class="o_tse_user_menu__name d-none d-sm-inline"
+                      t-esc="props.userName"/>
+            </button>
+            <div t-if="state.open" class="o_tse_user_menu__dropdown dropdown-menu show">
+                <div t-if="props.userName" class="dropdown-header" t-esc="props.userName"/>
+                <select t-if="props.languages and props.languages.length"
+                        class="form-select form-select-sm mx-2 my-1"
+                        style="width: calc(100% - 1rem);"
+                        t-att-title="languageLabel"
+                        t-on-change="onLangChange">
+                    <option t-foreach="props.languages" t-as="lang" t-key="lang[0]"
+                            t-att-value="lang[1]"
+                            t-att-data-return-url="lang[3]"
+                            t-att-selected="lang[0] === props.currentLang"
+                            t-esc="lang[2]"/>
+                </select>
+                <button type="button" class="dropdown-item"
+                        t-on-click="toggleColorScheme">
+                    <i t-att-class="colorScheme.state.scheme === 'dark' ? 'fa fa-sun-o' : 'fa fa-moon-o'"/>
+                    <t t-esc="darkModeLabel"/>
+                </button>
+                <a class="dropdown-item" t-att-href="securityUrl" t-esc="securityLabel"/>
+                <div class="dropdown-divider"/>
+                <a class="dropdown-item text-danger" t-att-href="logoutUrl" t-esc="logoutLabel"/>
+            </div>
+            <div t-if="state.open" class="o_tse_user_menu__backdrop" t-on-click="closeMenu"/>
+        </div>
+    </t>
+</templates>

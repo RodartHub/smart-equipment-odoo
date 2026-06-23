@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="tse_auth_page_layout" name="Smart Equipment Auth Page">
+        <t t-call="theme_smart_equipment.tse_shell_layout">
+            <t t-set="body_classname" t-value="'o_tse_portal_route o_tse_login'"/>
+            <div class="o_tse_login_page">
+                <div class="o_tse_login_card">
+                    <div class="o_tse_login_brand">Smart Equipment</div>
+                    <p t-if="auth_subtitle" class="o_tse_login_subtitle text-center mb-4" t-esc="auth_subtitle"/>
+                    <t t-out="0"/>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="tse_login" name="Smart Equipment Login">
+        <t t-call="theme_smart_equipment.tse_auth_page_layout">
+            <t t-set="auth_subtitle">Field portal sign in</t>
+            <form class="oe_login_form o_tse_login_form" role="form" action="/web/login" method="post">
+                <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                <input type="hidden" name="type" value="password"/>
+                <input type="hidden" name="redirect" t-att-value="redirect"/>
+
+                <div class="mb-3 field-login">
+                    <label for="login" class="form-label">Email</label>
+                    <input type="text" name="login" id="login" class="form-control o_tse_input"
+                           t-att-value="login" required="required" autocapitalize="off"
+                           autocomplete="username" placeholder="your@email.com"/>
+                </div>
+
+                <div class="mb-3 field-password">
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                        <label for="password" class="form-label mb-0">Password</label>
+                        <a t-if="reset_password_enabled"
+                           class="o_tse_link small"
+                           t-attf-href="/web/reset_password?{{ keep_query() }}">Forgot password?</a>
+                    </div>
+                    <input type="password" name="password" id="password" class="form-control o_tse_input"
+                           required="required" autocomplete="current-password" maxlength="4096"/>
+                </div>
+
+                <p t-if="error" class="alert alert-danger mb-3" role="alert" t-esc="error"/>
+                <p t-if="message" class="alert alert-success mb-3" role="status" t-esc="message"/>
+
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary o_tse_btn_primary">Sign in</button>
+                </div>
+            </form>
+        </t>
+    </template>
+
+    <template id="tse_reset_password" name="Smart Equipment Reset Password">
+        <t t-call="theme_smart_equipment.tse_auth_page_layout">
+            <t t-set="auth_subtitle">Recover your account</t>
+
+            <div t-if="message" class="o_tse_login_form">
+                <p class="alert alert-success" role="status" t-esc="message"/>
+                <a href="/web/login" class="o_tse_link">Back to sign in</a>
+            </div>
+
+            <form t-if="not message" class="oe_reset_password_form o_tse_login_form" role="form"
+                  action="/web/reset_password" method="post">
+                <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                <input type="hidden" name="redirect" t-att-value="redirect"/>
+                <input type="hidden" name="token" t-att-value="token"/>
+
+                <t t-if="token and not invalid_token">
+                    <div class="mb-3 field-password">
+                        <label for="password" class="form-label">New password</label>
+                        <input type="password" name="password" id="password" class="form-control o_tse_input"
+                               required="required" autofocus="autofocus"/>
+                    </div>
+                    <div class="mb-3 field-confirm_password">
+                        <label for="confirm_password" class="form-label">Confirm password</label>
+                        <input type="password" name="confirm_password" id="confirm_password"
+                               class="form-control o_tse_input" required="required"/>
+                    </div>
+                </t>
+
+                <t t-if="not token">
+                    <div class="mb-3 field-login">
+                        <label for="login" class="form-label">Email</label>
+                        <input type="text" name="login" id="login" class="form-control o_tse_input"
+                               t-att-value="login" required="required" autocapitalize="off"
+                               autofocus="autofocus" placeholder="your@email.com"/>
+                    </div>
+                </t>
+
+                <p t-if="error" class="alert alert-danger mb-3" role="alert" t-esc="error"/>
+
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary o_tse_btn_primary">
+                        <t t-if="token">Set new password</t>
+                        <t t-else="">Send reset link</t>
+                    </button>
+                    <a t-attf-href="/web/login?{{ keep_query() }}" class="o_tse_link text-center small">
+                        Back to sign in
+                    </a>
+                </div>
+            </form>
+        </t>
+    </template>
+
+</odoo>

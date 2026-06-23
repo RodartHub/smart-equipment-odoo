@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.RedeployWizard">
+        <Dialog title="dialogTitle" size="'md'">
+            <TrocLoading t-if="state.loading"/>
+            <div t-else="">
+                <label class="form-label" t-esc="targetStoreLabel"/>
+                <select class="form-select" t-model.number="state.storeId">
+                    <option t-foreach="state.stores" t-as="store" t-key="store.id"
+                            t-att-value="store.id" t-esc="store.display_name"/>
+                </select>
+            </div>
+            <div t-if="state.error" class="alert alert-danger mt-3" t-esc="state.error"/>
+            <t t-set-slot="footer">
+                <button type="button" class="btn btn-secondary" t-on-click="props.close"
+                        t-esc="cancelLabel"/>
+                <button type="button" class="btn btn-primary" t-att-disabled="state.submitting or state.loading"
+                        t-on-click="submit" t-esc="confirmLabel"/>
+            </t>
+        </Dialog>
+    </t>
+</templates>

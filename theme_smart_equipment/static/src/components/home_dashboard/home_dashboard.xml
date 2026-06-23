@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.HomeDashboard">
+        <div class="o_tse_home_dashboard">
+            <h2 class="mb-3" t-esc="title"/>
+            <TrocLoading t-if="state.loading" skeleton="true"/>
+            <div t-elif="state.stats" class="o_tse_kpi_grid">
+                <t t-if="state.stats.role === 'ambassador'">
+                    <button type="button" class="o_tse_kpi_card"
+                            t-on-click="() => this.navigate('equipment')">
+                        <div class="o_tse_kpi_card__value" t-esc="state.stats.equipment_total"/>
+                        <div class="o_tse_kpi_card__label" t-esc="equipmentLabel"/>
+                    </button>
+                    <button type="button" class="o_tse_kpi_card"
+                            t-on-click="() => this.navigate('rmas')">
+                        <div class="o_tse_kpi_card__value" t-esc="state.stats.rma_open"/>
+                        <div class="o_tse_kpi_card__label" t-esc="openRmasLabel"/>
+                    </button>
+                    <button type="button" class="o_tse_kpi_card"
+                            t-on-click="() => this.navigate('equipment')">
+                        <div class="o_tse_kpi_card__value" t-esc="state.stats.equipment_in_repair"/>
+                        <div class="o_tse_kpi_card__label" t-esc="inRepairLabel"/>
+                    </button>
+                </t>
+                <t t-else="">
+                    <button type="button" class="o_tse_kpi_card"
+                            t-on-click="() => this.navigate('queue')">
+                        <div class="o_tse_kpi_card__value" t-esc="state.stats.queue_total"/>
+                        <div class="o_tse_kpi_card__label" t-esc="queueTotalLabel"/>
+                    </button>
+                    <button t-foreach="stageEntries" t-as="entry" t-key="entry.stage"
+                            type="button" class="o_tse_kpi_card"
+                            t-on-click="() => this.navigate('queue', {stage: entry.stage})">
+                        <div class="o_tse_kpi_card__value" t-esc="entry.count"/>
+                        <div class="o_tse_kpi_card__label" t-esc="entry.label"/>
+                    </button>
+                    <div t-if="state.stats.oldest_new_hours !== null" class="o_tse_kpi_card o_tse_kpi_card--info">
+                        <div class="o_tse_kpi_card__value">
+                            <t t-esc="state.stats.oldest_new_hours"/><t t-esc="hoursSuffix"/>
+                        </div>
+                        <div class="o_tse_kpi_card__label" t-esc="oldestNewRmaLabel"/>
+                    </div>
+                </t>
+            </div>
+        </div>
+    </t>
+</templates>

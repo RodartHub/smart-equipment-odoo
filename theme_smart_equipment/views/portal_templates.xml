@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <template id="portal_my_home_troc" name="Portal Home: Smart Equipment"
+              inherit_id="portal.portal_my_home" priority="60">
+        <xpath expr="//div[hasclass('o_portal_docs')]" position="before">
+            <t t-set="portal_client_category_enable" t-value="True"/>
+        </xpath>
+        <div id="portal_client_category" position="inside">
+            <t t-if="request.env.user.troc_store_id">
+                <t t-call="portal.portal_docs_entry">
+                    <t t-set="title">Smart Equipment</t>
+                    <t t-set="text">Field equipment dashboard and RMA requests</t>
+                    <t t-set="url" t-value="'/my/troc/app'"/>
+                    <t t-set="config_card" t-value="True"/>
+                </t>
+            </t>
+        </div>
+        <div id="portal_service_category" position="inside">
+            <t t-if="request.env.user.troc_is_support or request.env.user.has_group('troc_field_equipment.group_troc_support')">
+                <t t-call="portal.portal_docs_entry">
+                    <t t-set="title">RMA Support</t>
+                    <t t-set="text">Manage break/fix tickets and redeploy equipment</t>
+                    <t t-set="url" t-value="'/my/troc/app'"/>
+                    <t t-set="config_card" t-value="True"/>
+                </t>
+            </t>
+        </div>
+    </template>
+
+    <!-- Early theme bootstrap: color scheme + background before paint (no FOUC) -->
+    <template id="tse_head_inject" name="Smart Equipment Head Inject">
+        <script type="text/javascript">
+            (function () {
+                var match = document.cookie.match(/(?:^|;\s*)color_scheme=([^;]+)/);
+                var scheme = match &amp;&amp; match[1] === 'dark' ? 'dark' : 'light';
+                document.documentElement.setAttribute('data-bs-theme', scheme);
+            })();
+        </script>
+        <style>
+            html, body, #wrapwrap, main {
+                background-color: #f8fafc !important;
+            }
+            html[data-bs-theme="dark"],
+            html[data-bs-theme="dark"] body,
+            html[data-bs-theme="dark"] #wrapwrap,
+            html[data-bs-theme="dark"] main {
+                background-color: #0f172a !important;
+            }
+        </style>
+    </template>
+
+    <!-- Minimal layout: no website header/footer, no portal container -->
+    <template id="tse_shell_layout" name="Smart Equipment Shell Layout">
+        <t t-call="web.frontend_layout">
+            <t t-set="html_data" t-value="{'style': 'height: 100%;'}"/>
+            <t t-set="body_classname" t-value="body_classname or 'o_tse_portal_route'"/>
+            <t t-set="no_header" t-value="True"/>
+            <t t-set="no_footer" t-value="True"/>
+            <t t-set="head_tse">
+                <t t-call="theme_smart_equipment.tse_head_inject"/>
+            </t>
+            <t t-set="head" t-value="head_tse + (head or '')"/>
+            <div id="wrap" t-attf-class="o_tse_shell_wrap #{shell_wrap_class or ''}">
+                <t t-out="0"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="portal_app_page" name="Smart Equipment App Shell">
+        <t t-call="theme_smart_equipment.tse_shell_layout">
+            <t t-set="head_tse_manifest">
+                <link rel="manifest" href="/my/troc/manifest.webmanifest"/>
+                <meta name="theme-color" content="#0d9488"/>
+            </t>
+            <t t-set="head" t-value="(head or '') + head_tse_manifest"/>
+            <owl-component name="theme_smart_equipment.app_shell"
+                           t-att-props="troc_app_props"/>
+        </t>
+    </template>
+
+
+</odoo>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.EquipmentDetail">
+        <div class="o_tse_equipment_detail">
+            <button type="button" class="btn btn-link ps-0 mb-2" t-on-click="props.onBack">
+                <i class="fa fa-arrow-left"/> <t t-esc="backLabel"/>
+            </button>
+            <TrocLoading t-if="state.loading" skeleton="true"/>
+            <t t-elif="state.data">
+                <TrocCard title="state.data.name">
+                    <p class="mb-2">
+                        <TrocStatusChip label="stateLabel(state.data)"
+                                        variant="state.data.state"
+                                        kind="'state'"/>
+                    </p>
+                    <p t-if="state.data.program" class="text-muted mb-2" t-esc="state.data.program"/>
+                    <p t-if="state.data.open_rma" class="small mb-0" style="color: var(--tse-color-warning);">
+                        Open RMA: <t t-esc="stageLabel(state.data.open_rma)"/>
+                    </p>
+                </TrocCard>
+                <h4 class="mt-4 mb-3" t-esc="historyTitle"/>
+                <div class="o_tse_ticket_list">
+                    <button t-foreach="state.data.tickets" t-as="ticket" t-key="ticket.id"
+                            type="button" class="o_tse_card d-flex justify-content-between align-items-center"
+                            t-on-click="() => props.onOpenRma and props.onOpenRma(ticket.id)">
+                        <div>
+                            <strong t-esc="ticket.name"/>
+                        </div>
+                        <TrocStatusChip label="stageLabel(ticket)"
+                                        variant="ticket.stage"
+                                        kind="'stage'"/>
+                    </button>
+                </div>
+            </t>
+        </div>
+    </t>
+</templates>

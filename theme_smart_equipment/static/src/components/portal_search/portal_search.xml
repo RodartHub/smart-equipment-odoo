@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.PortalSearch">
+        <div class="o_tse_portal_search">
+            <input type="search" class="form-control form-control-sm"
+                   t-att-placeholder="placeholder"
+                   t-att-value="state.query"
+                   t-on-input="onInput"/>
+            <div t-if="state.open and state.query.length >= 2" class="o_tse_portal_search__dropdown">
+                <TrocLoading t-if="state.loading"/>
+                <t t-elif="state.results">
+                    <div t-if="!state.results.equipment.length and !state.results.rmas.length"
+                         class="dropdown-item text-muted" t-esc="noResultsLabel"/>
+                    <button t-foreach="state.results.equipment" t-as="item" t-key="'eq-' + item.id"
+                            type="button" class="dropdown-item"
+                            t-on-click="() => this.selectEquipment(item)">
+                        <i class="fa fa-cube me-2"/> <t t-esc="item.name"/>
+                    </button>
+                    <button t-foreach="state.results.rmas" t-as="item" t-key="'rma-' + item.id"
+                            type="button" class="dropdown-item"
+                            t-on-click="() => this.selectRma(item)">
+                        <i class="fa fa-list-alt me-2"/> <t t-esc="item.name"/>
+                    </button>
+                </t>
+            </div>
+            <div t-if="state.open" class="o_tse_portal_search__backdrop" t-on-click="close"/>
+        </div>
+    </t>
+</templates>

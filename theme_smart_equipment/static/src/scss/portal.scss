@@ -1,0 +1,672 @@
+// Smart Equipment portal styles (single file — no @import; Odoo resolves imports via Bootstrap paths)
+
+:root,
+[data-bs-theme="light"] {
+    --tse-color-primary: #0d9488;
+    --tse-color-primary-hover: #0f766e;
+    --tse-color-primary-subtle: #ccfbf1;
+    --tse-color-surface: #f8fafc;
+    --tse-color-surface-elevated: #ffffff;
+    --tse-color-border: #e2e8f0;
+    --tse-color-border-strong: #cbd5e1;
+    --tse-color-text: #0f172a;
+    --tse-color-text-muted: #64748b;
+    --tse-color-text-inverse: #ffffff;
+    --tse-color-success: #16a34a;
+    --tse-color-success-bg: #dcfce7;
+    --tse-color-warning: #d97706;
+    --tse-color-warning-bg: #fef3c7;
+    --tse-color-danger: #dc2626;
+    --tse-color-danger-bg: #fee2e2;
+    --tse-color-info: #0284c7;
+    --tse-color-info-bg: #e0f2fe;
+    --tse-color-secondary: #64748b;
+    --tse-color-secondary-bg: #f1f5f9;
+    --tse-radius-sm: 0.375rem;
+    --tse-radius-md: 0.5rem;
+    --tse-radius-lg: 0.75rem;
+    --tse-radius-full: 9999px;
+    --tse-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+    --tse-shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+    --tse-shadow-lg: 0 8px 24px rgba(15, 23, 42, 0.12);
+    --tse-spacing-xs: 0.25rem;
+    --tse-spacing-sm: 0.5rem;
+    --tse-spacing-md: 1rem;
+    --tse-spacing-lg: 1.5rem;
+    --tse-spacing-xl: 2rem;
+    --tse-font-family: "Inter", system-ui, -apple-system, sans-serif;
+    --tse-font-size-xs: 0.75rem;
+    --tse-font-size-sm: 0.875rem;
+    --tse-font-size-base: 1rem;
+    --tse-font-size-lg: 1.125rem;
+    --tse-font-size-xl: 1.25rem;
+    --tse-header-height: 3.5rem;
+    --tse-action-bar-height: 3.25rem;
+}
+
+[data-bs-theme="dark"] {
+    --tse-color-primary: #2dd4bf;
+    --tse-color-primary-hover: #5eead4;
+    --tse-color-primary-subtle: #134e4a;
+    --tse-color-surface: #0f172a;
+    --tse-color-surface-elevated: #1e293b;
+    --tse-color-border: #334155;
+    --tse-color-border-strong: #475569;
+    --tse-color-text: #f1f5f9;
+    --tse-color-text-muted: #94a3b8;
+    --tse-color-text-inverse: #0f172a;
+    --tse-color-success: #4ade80;
+    --tse-color-success-bg: #14532d;
+    --tse-color-warning: #fbbf24;
+    --tse-color-warning-bg: #78350f;
+    --tse-color-danger: #f87171;
+    --tse-color-danger-bg: #7f1d1d;
+    --tse-color-info: #38bdf8;
+    --tse-color-info-bg: #0c4a6e;
+    --tse-color-secondary: #94a3b8;
+    --tse-color-secondary-bg: #334155;
+    --tse-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --tse-shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --tse-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+$o-tse-state-colors: (
+    "in_warehouse": (bg: var(--tse-color-secondary-bg), fg: var(--tse-color-secondary)),
+    "in_store": (bg: var(--tse-color-success-bg), fg: var(--tse-color-success)),
+    "in_transit": (bg: var(--tse-color-warning-bg), fg: var(--tse-color-warning)),
+    "in_repair": (bg: var(--tse-color-danger-bg), fg: var(--tse-color-danger)),
+    "ready": (bg: var(--tse-color-info-bg), fg: var(--tse-color-info)),
+    "decommissioned": (bg: var(--tse-color-secondary-bg), fg: var(--tse-color-text-muted)),
+);
+
+$o-tse-stage-colors: (
+    "new": (bg: var(--tse-color-info-bg), fg: var(--tse-color-info)),
+    "approved": (bg: var(--tse-color-primary-subtle), fg: var(--tse-color-primary)),
+    "in_transit": (bg: var(--tse-color-warning-bg), fg: var(--tse-color-warning)),
+    "received": (bg: var(--tse-color-info-bg), fg: var(--tse-color-info)),
+    "under_repair": (bg: var(--tse-color-danger-bg), fg: var(--tse-color-danger)),
+    "ready": (bg: var(--tse-color-success-bg), fg: var(--tse-color-success)),
+    "redeployed": (bg: var(--tse-color-primary-subtle), fg: var(--tse-color-primary)),
+    "closed": (bg: var(--tse-color-secondary-bg), fg: var(--tse-color-secondary)),
+);
+
+.o_tse_app {
+    font-family: var(--tse-font-family);
+    color: var(--tse-color-text);
+    background: var(--tse-color-surface);
+    min-height: 100vh;
+    width: 100%;
+}
+
+.o_tse_card {
+    background: var(--tse-color-surface-elevated);
+    border: 1px solid var(--tse-color-border);
+    border-radius: var(--tse-radius-lg);
+    box-shadow: var(--tse-shadow-sm);
+    padding: var(--tse-spacing-md);
+    transition: box-shadow 0.15s ease;
+
+    &:hover {
+        box-shadow: var(--tse-shadow-md);
+    }
+}
+
+.o_tse_empty_state {
+    text-align: center;
+    padding: var(--tse-spacing-xl) var(--tse-spacing-md);
+    color: var(--tse-color-text-muted);
+
+    .o_tse_empty_state__icon {
+        font-size: 2.5rem;
+        margin-bottom: var(--tse-spacing-sm);
+        opacity: 0.5;
+    }
+
+    .o_tse_empty_state__title {
+        font-size: var(--tse-font-size-lg);
+        font-weight: 600;
+        color: var(--tse-color-text);
+        margin-bottom: var(--tse-spacing-xs);
+    }
+}
+
+.o_tse_loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: var(--tse-spacing-xl);
+    gap: var(--tse-spacing-sm);
+    color: var(--tse-color-text-muted);
+}
+
+.o_tse_skeleton {
+    background: linear-gradient(
+        90deg,
+        var(--tse-color-border) 25%,
+        var(--tse-color-surface-elevated) 50%,
+        var(--tse-color-border) 75%
+    );
+    background-size: 200% 100%;
+    animation: tse-skeleton-pulse 1.5s ease-in-out infinite;
+    border-radius: var(--tse-radius-sm);
+    height: 1rem;
+    margin-bottom: var(--tse-spacing-sm);
+}
+
+@keyframes tse-skeleton-pulse {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.o_tse_action_bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--tse-spacing-sm);
+    padding: var(--tse-spacing-md);
+    background: var(--tse-color-surface-elevated);
+    border-top: 1px solid var(--tse-color-border);
+    min-height: var(--tse-action-bar-height);
+    align-items: center;
+}
+
+@each $state, $colors in $o-tse-state-colors {
+    .o_tse_chip--state-#{$state} {
+        background: map-get($colors, bg);
+        color: map-get($colors, fg);
+    }
+}
+
+@each $stage, $colors in $o-tse-stage-colors {
+    .o_tse_chip--stage-#{$stage} {
+        background: map-get($colors, bg);
+        color: map-get($colors, fg);
+    }
+}
+
+.o_tse_status_chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.15rem 0.6rem;
+    border-radius: var(--tse-radius-full);
+    font-size: var(--tse-font-size-xs);
+    font-weight: 600;
+    text-transform: capitalize;
+    white-space: nowrap;
+}
+
+.o_tse_header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--tse-header-height);
+    padding: 0 var(--tse-spacing-md);
+    background: var(--tse-color-surface-elevated);
+    border-bottom: 1px solid var(--tse-color-border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    &__brand {
+        font-weight: 700;
+        font-size: var(--tse-font-size-lg);
+        color: var(--tse-color-primary);
+    }
+
+    &__store {
+        font-size: var(--tse-font-size-sm);
+        color: var(--tse-color-text-muted);
+        margin-left: var(--tse-spacing-sm);
+    }
+
+    &__controls {
+        display: flex;
+        align-items: center;
+        gap: var(--tse-spacing-sm);
+    }
+}
+
+.o_tse_main {
+    padding: var(--tse-spacing-md);
+    padding-bottom: calc(var(--tse-bottom-nav-height, 4rem) + var(--tse-spacing-md));
+    max-width: 1200px;
+    margin: 0 auto;
+
+    @media (min-width: 768px) {
+        padding-bottom: var(--tse-spacing-md);
+    }
+}
+
+.o_tse_bottom_nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    height: var(--tse-bottom-nav-height, 4rem);
+    padding-bottom: env(safe-area-inset-bottom, 0);
+    background: var(--tse-color-surface-elevated);
+    border-top: 1px solid var(--tse-color-border);
+    z-index: 200;
+
+    .o_tse_nav_item {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.15rem;
+        border: none;
+        background: transparent;
+        color: var(--tse-color-text-muted);
+        font-size: var(--tse-font-size-xs);
+        min-height: 48px;
+        position: relative;
+
+        &--active {
+            color: var(--tse-color-primary);
+        }
+
+        .fa {
+            font-size: 1.1rem;
+        }
+    }
+}
+
+.o_tse_portal_nav__desktop {
+    gap: var(--tse-spacing-xs);
+    padding: var(--tse-spacing-sm) var(--tse-spacing-md);
+    border-bottom: 1px solid var(--tse-color-border);
+    background: var(--tse-color-surface-elevated);
+
+    .o_tse_nav_item {
+        border: none;
+        background: transparent;
+        padding: 0.4rem 0.9rem;
+        border-radius: var(--tse-radius-full);
+        color: var(--tse-color-text-muted);
+        font-weight: 500;
+        position: relative;
+
+        &--active {
+            background: var(--tse-color-primary-subtle);
+            color: var(--tse-color-primary);
+        }
+    }
+}
+
+.o_tse_nav_badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.1rem;
+    height: 1.1rem;
+    padding: 0 0.25rem;
+    border-radius: var(--tse-radius-full);
+    background: var(--tse-color-danger);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    margin-left: 0.25rem;
+}
+
+.o_tse_bottom_nav .o_tse_nav_badge {
+    position: absolute;
+    top: 0.35rem;
+    right: calc(50% - 1.25rem);
+    margin-left: 0;
+}
+
+.o_tse_user_menu {
+    position: relative;
+
+    &__toggle {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--tse-spacing-sm);
+        border: 1px solid var(--tse-color-border);
+        background: var(--tse-color-surface-elevated);
+    }
+
+    &__avatar {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 1.75rem;
+        height: 1.75rem;
+        border-radius: var(--tse-radius-full);
+        background: var(--tse-color-primary-subtle);
+        color: var(--tse-color-primary);
+        font-size: var(--tse-font-size-xs);
+        font-weight: 700;
+    }
+
+    &__name {
+        max-width: 8rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    &__dropdown {
+        position: absolute;
+        right: 0;
+        top: calc(100% + 0.35rem);
+        min-width: 12rem;
+        z-index: 300;
+    }
+
+    &__backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 250;
+    }
+}
+
+.o_tse_portal_search {
+    position: relative;
+    max-width: 14rem;
+    margin-right: var(--tse-spacing-sm);
+
+    &__dropdown {
+        position: absolute;
+        top: calc(100% + 0.25rem);
+        left: 0;
+        right: 0;
+        background: var(--tse-color-surface-elevated);
+        border: 1px solid var(--tse-color-border);
+        border-radius: var(--tse-radius-md);
+        box-shadow: var(--tse-shadow-md);
+        z-index: 300;
+        max-height: 16rem;
+        overflow-y: auto;
+    }
+
+    &__backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 200;
+    }
+}
+
+.o_tse_offline_banner {
+    border-radius: 0;
+    text-align: center;
+}
+
+.o_tse_kpi_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: var(--tse-spacing-md);
+}
+
+.o_tse_kpi_card {
+    border: 1px solid var(--tse-color-border);
+    border-radius: var(--tse-radius-lg);
+    background: var(--tse-color-surface-elevated);
+    padding: var(--tse-spacing-md);
+    text-align: center;
+    cursor: pointer;
+    transition: box-shadow 0.15s ease;
+
+    &:hover {
+        box-shadow: var(--tse-shadow-md);
+    }
+
+    &__value {
+        font-size: var(--tse-font-size-xl);
+        font-weight: 700;
+        color: var(--tse-color-primary);
+    }
+
+    &__label {
+        font-size: var(--tse-font-size-sm);
+        color: var(--tse-color-text-muted);
+        text-transform: capitalize;
+    }
+}
+
+.o_tse_card--clickable {
+    cursor: pointer;
+
+    &:hover {
+        border-color: var(--tse-color-primary);
+    }
+}
+
+.o_tse_filters_bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--tse-spacing-sm);
+    align-items: center;
+}
+
+.o_tse_kanban {
+    display: flex;
+    gap: var(--tse-spacing-sm);
+    overflow-x: auto;
+    padding-bottom: var(--tse-spacing-sm);
+
+    &__column {
+        min-width: 220px;
+        flex: 0 0 220px;
+        background: var(--tse-color-surface);
+        border-radius: var(--tse-radius-md);
+        padding: var(--tse-spacing-sm);
+    }
+
+    &__header {
+        display: flex;
+        align-items: center;
+        margin-bottom: var(--tse-spacing-sm);
+    }
+
+    &__card {
+        display: block;
+        width: 100%;
+        text-align: left;
+        border: 1px solid var(--tse-color-border);
+        border-radius: var(--tse-radius-md);
+        background: var(--tse-color-surface-elevated);
+        padding: var(--tse-spacing-sm);
+        margin-bottom: var(--tse-spacing-xs);
+        cursor: pointer;
+
+        &:hover {
+            border-color: var(--tse-color-primary);
+        }
+    }
+}
+
+.o_tse_timeline {
+    &__item {
+        border-left: 2px solid var(--tse-color-border);
+        padding-left: var(--tse-spacing-md);
+        margin-bottom: var(--tse-spacing-md);
+    }
+
+    &__date {
+        margin-bottom: var(--tse-spacing-xs);
+    }
+}
+
+.o_tse_equipment_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--tse-spacing-md);
+
+    @media (min-width: 576px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 992px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.o_tse_support_board {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--tse-spacing-md);
+
+    @media (min-width: 992px) {
+        grid-template-columns: 2fr 3fr;
+    }
+}
+
+.o_tse_ticket_list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--tse-spacing-xs);
+}
+
+.o_tse_ticket_item {
+    text-align: left;
+    background: var(--tse-color-surface-elevated);
+    border: 1px solid var(--tse-color-border);
+    border-radius: var(--tse-radius-md);
+    padding: var(--tse-spacing-sm) var(--tse-spacing-md);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+
+    &:hover {
+        border-color: var(--tse-color-primary);
+    }
+
+    &--active {
+        border-color: var(--tse-color-primary);
+        background: var(--tse-color-primary-subtle);
+    }
+}
+
+body.o_tse_portal_route {
+    background: var(--tse-color-surface) !important;
+
+    #wrapwrap {
+        background: var(--tse-color-surface) !important;
+        min-height: 100vh;
+    }
+
+    #wrapwrap > header,
+    #wrapwrap > footer,
+    .o_portal_navbar,
+    .o_portal_submenu {
+        display: none !important;
+    }
+
+    #wrapwrap > main {
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        background: var(--tse-color-surface) !important;
+    }
+
+    .o_tse_shell_wrap,
+    .o_tse_portal_mount {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .container,
+    .o_portal_wrap .container {
+        max-width: 100% !important;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+}
+
+// Login page
+.o_tse_login_page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--tse-spacing-lg);
+    background: var(--tse-color-surface);
+}
+
+.o_tse_login_card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--tse-color-surface-elevated);
+    border: 1px solid var(--tse-color-border);
+    border-radius: var(--tse-radius-lg);
+    padding: var(--tse-spacing-xl);
+    box-shadow: var(--tse-shadow-md);
+}
+
+.o_tse_login_brand {
+    color: var(--tse-color-primary);
+    font-weight: 700;
+    font-size: var(--tse-font-size-xl);
+    text-align: center;
+    margin-bottom: var(--tse-spacing-xs);
+}
+
+.o_tse_login_subtitle {
+    color: var(--tse-color-text-muted);
+    font-size: var(--tse-font-size-sm);
+}
+
+.o_tse_link {
+    color: var(--tse-color-primary);
+    text-decoration: none;
+
+    &:hover {
+        color: var(--tse-color-primary-hover);
+        text-decoration: underline;
+    }
+}
+
+body.o_tse_login {
+    .oe_login_form,
+    .o_tse_login_form {
+        max-width: 100%;
+        margin: 0;
+
+        .form-label {
+            color: var(--tse-color-text);
+            font-weight: 500;
+        }
+
+        .form-control,
+        .o_tse_input {
+            background: var(--tse-color-surface);
+            border: 1px solid var(--tse-color-border);
+            color: var(--tse-color-text);
+            border-radius: var(--tse-radius-md);
+            padding: 0.625rem 0.75rem;
+
+            &:focus {
+                border-color: var(--tse-color-primary);
+                box-shadow: 0 0 0 0.2rem rgba(13, 148, 136, 0.2);
+            }
+        }
+
+        .btn-primary,
+        .o_tse_btn_primary {
+            background: var(--tse-color-primary);
+            border-color: var(--tse-color-primary);
+            border-radius: var(--tse-radius-md);
+            font-weight: 600;
+            padding: 0.625rem 1rem;
+
+            &:hover {
+                background: var(--tse-color-primary-hover);
+                border-color: var(--tse-color-primary-hover);
+            }
+        }
+
+        .alert-danger {
+            background: var(--tse-color-danger-bg);
+            color: var(--tse-color-danger);
+            border: none;
+        }
+    }
+}

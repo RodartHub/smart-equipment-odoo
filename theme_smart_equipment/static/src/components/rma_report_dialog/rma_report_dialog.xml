@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.RmaReportDialog">
+        <Dialog title="dialogTitle" size="'md'">
+            <div class="mb-3">
+                <label class="form-label" t-esc="failureTypeLabel"/>
+                <select class="form-select" t-model="state.failureType">
+                    <option t-foreach="failureTypeOptions" t-as="opt" t-key="opt.value"
+                            t-att-value="opt.value" t-esc="opt.label"/>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label class="form-label" t-esc="descriptionLabel"/>
+                <textarea class="form-control" rows="4" t-model="state.description"
+                          t-att-placeholder="descriptionPlaceholder"/>
+            </div>
+            <div t-if="state.error" class="alert alert-danger" t-esc="state.error"/>
+            <t t-set-slot="footer">
+                <button type="button" class="btn btn-secondary" t-on-click="props.close"
+                        t-esc="cancelLabel"/>
+                <button type="button" class="btn btn-primary" t-att-disabled="state.submitting"
+                        t-on-click="submit">
+                    <span t-if="state.submitting" class="spinner-border spinner-border-sm me-1"/>
+                    <t t-esc="submitLabel"/>
+                </button>
+            </t>
+        </Dialog>
+    </t>
+</templates>

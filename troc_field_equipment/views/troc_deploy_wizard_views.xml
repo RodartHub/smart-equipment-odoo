@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_troc_deploy_wizard_form" model="ir.ui.view">
+        <field name="name">troc.deploy.wizard.form</field>
+        <field name="model">troc.deploy.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Deploy to Store">
+                <group>
+                    <field name="lot_id"/>
+                    <field name="store_id"/>
+                    <field name="program_id"/>
+                </group>
+                <footer>
+                    <button name="action_deploy" string="Deploy" type="object" class="btn-primary"/>
+                    <button string="Cancel" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_troc_deploy_wizard" model="ir.actions.act_window">
+        <field name="name">Deploy to Store</field>
+        <field name="res_model">troc.deploy.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

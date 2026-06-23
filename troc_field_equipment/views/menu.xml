@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_troc_root"
+              name="T-ROC Field Ops"
+              groups="troc_field_equipment.group_troc_user,troc_field_equipment.group_troc_manager"
+              sequence="45"/>
+
+    <menuitem id="menu_troc_configuration"
+              name="Configuration"
+              parent="menu_troc_root"
+              sequence="90"
+              groups="troc_field_equipment.group_troc_manager"/>
+
+    <menuitem id="menu_troc_field_ops_profiles"
+              name="Field Ops Profiles"
+              parent="menu_troc_configuration"
+              action="action_troc_field_ops_profile"
+              sequence="10"
+              groups="troc_field_equipment.group_troc_manager"/>
+
+    <menuitem id="menu_troc_programs"
+              name="Programs"
+              parent="menu_troc_root"
+              action="action_troc_retail_program"
+              sequence="10"/>
+
+    <menuitem id="menu_troc_stores"
+              name="Stores"
+              parent="menu_troc_root"
+              action="action_troc_store"
+              sequence="20"/>
+
+    <menuitem id="menu_troc_equipment"
+              name="Equipment"
+              parent="menu_troc_root"
+              action="action_troc_equipment"
+              sequence="30"/>
+
+    <menuitem id="menu_troc_rma"
+              name="RMA Tickets"
+              parent="menu_troc_root"
+              action="action_troc_rma_tickets"
+              sequence="40"/>
+
+    <menuitem id="menu_troc_deploy"
+              name="Deploy to Store"
+              parent="menu_troc_root"
+              action="action_troc_deploy_wizard"
+              sequence="50"
+              groups="troc_field_equipment.group_troc_manager"/>
+</odoo>

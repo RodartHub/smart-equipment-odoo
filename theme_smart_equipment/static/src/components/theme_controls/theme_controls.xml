@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.ThemeControls">
+        <div class="o_tse_header__controls">
+            <select t-if="props.languages and props.languages.length"
+                    class="form-select form-select-sm"
+                    t-att-title="languageLabel"
+                    t-on-change="onLangChange">
+                <option t-foreach="props.languages" t-as="lang" t-key="lang[0]"
+                        t-att-value="lang[1]"
+                        t-att-data-return-url="lang[3]"
+                        t-att-selected="lang[0] === props.currentLang"
+                        t-esc="lang[2]"/>
+            </select>
+            <button type="button" class="btn btn-sm btn-outline-secondary"
+                    t-att-title="darkModeLabel"
+                    t-on-click="toggleColorScheme">
+                <i t-att-class="colorScheme.state.scheme === 'dark' ? 'fa fa-sun-o' : 'fa fa-moon-o'"/>
+            </button>
+        </div>
+    </t>
+</templates>

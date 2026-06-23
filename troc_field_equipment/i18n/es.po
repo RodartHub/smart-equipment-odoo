@@ -1,0 +1,938 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* troc_field_equipment
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-08 00:26+0000\n"
+"PO-Revision-Date: 2026-06-08 00:26+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Action completed."
+msgstr "Acción completada."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Action failed."
+msgstr "La acción falló."
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__active
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__troc_retail_program__state__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__ambassador_user_ids
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_troc_store_form
+msgid "Ambassadors"
+msgstr "Embajadores"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "An open RMA already exists for this serial."
+msgstr "Ya existe un RMA abierto para este serial."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Approve"
+msgstr "Aprobar"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_helpdesk_ticket_form_troc
+msgid "Approve RMA"
+msgstr "Aprobar RMA"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__approved
+msgid "Approved"
+msgstr "Aprobado"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__brand
+msgid "Brand"
+msgstr "Marca"
+
+#. module: troc_field_equipment
+#: model_terms:helpdesk.team,description:troc_field_equipment.helpdesk_team_troc
+msgid "Break/fix and RMA for retail field equipment"
+msgstr "Soporte break/fix y RMA para equipos de retail en campo"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_troc_deploy_wizard_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/wizard/troc_deploy_wizard.py:0
+msgid "Cannot deploy to a closed program."
+msgstr "No se puede desplegar en un programa cerrado."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Close"
+msgstr "Cerrar"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_helpdesk_ticket_form_troc
+msgid "Close RMA"
+msgstr "Cerrar RMA"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__closed
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__troc_retail_program__state__closed
+msgid "Closed"
+msgstr "Cerrado"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__company_id
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__company_id
+msgid "Company"
+msgstr "Compañía"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Confirm Redeploy"
+msgstr "Confirmar redespliegue"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_failure_type__connectivity
+msgid "Connectivity"
+msgstr "Conectividad"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__create_uid
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__create_uid
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__create_date
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__create_date
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_lot__troc_current_store_id
+msgid "Current Store"
+msgstr "Tienda actual"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__date_end
+msgid "Date End"
+msgstr "Fecha fin"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__date_start
+msgid "Date Start"
+msgstr "Fecha inicio"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_lot__troc_equipment_state__decommissioned
+msgid "Decommissioned"
+msgstr "Dado de baja"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_picking__troc_picking_kind__deploy
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_troc_deploy_wizard_form
+msgid "Deploy"
+msgstr "Desplegar"
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_troc_deploy_wizard
+msgid "Deploy Equipment to Store"
+msgstr "Desplegar equipo en tienda"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/wizard/troc_deploy_wizard.py:0
+msgid "Deploy Transfer"
+msgstr "Transferencia de despliegue"
+
+#. module: troc_field_equipment
+#: model:ir.actions.act_window,name:troc_field_equipment.action_troc_deploy_wizard
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_deploy
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_troc_deploy_wizard_form
+msgid "Deploy to Store"
+msgstr "Desplegar en tienda"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Describe the issue..."
+msgstr "Describe el problema..."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Description"
+msgstr "Descripción"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__display_name
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__display_name
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__troc_retail_program__state__draft
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: troc_field_equipment
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_equipment
+msgid "Equipment"
+msgstr "Equipos"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_lot_id
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_picking__troc_lot_id
+msgid "Equipment Serial"
+msgstr "Serial del equipo"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_lot__troc_equipment_state
+msgid "Equipment State"
+msgstr "Estado del equipo"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Equipment not found."
+msgstr "Equipo no encontrado."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Equipment received at repair center: %s"
+msgstr "Equipo recibido en centro de reparación: %s"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Failed to create RMA."
+msgstr "No se pudo crear el RMA."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Failure Type"
+msgstr "Tipo de falla"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Failure:"
+msgstr "Falla:"
+
+#. module: troc_field_equipment
+#: model:res.groups,name:troc_field_equipment.group_troc_ambassador
+msgid "Field Ambassador"
+msgstr "Embajador de campo"
+
+#. module: troc_field_equipment
+#: model:ir.actions.act_window,name:troc_field_equipment.action_troc_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_breadcrumbs_troc
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_equipment_page
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_my_home_troc_equipment
+msgid "Field Equipment"
+msgstr "Equipos de campo"
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "Ticket de helpdesk"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__id
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__id
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__id
+msgid "ID"
+msgstr "ID"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_lot__troc_equipment_state__in_repair
+msgid "In Repair"
+msgstr "En reparación"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_lot__troc_equipment_state__in_store
+msgid "In Store"
+msgstr "En tienda"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__in_transit
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_lot__troc_equipment_state__in_transit
+msgid "In Transit"
+msgstr "En tránsito"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_lot__troc_equipment_state__in_warehouse
+msgid "In Warehouse"
+msgstr "En almacén"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Invalid RMA stage. Current: %(current)s, expected one of: %(expected)s"
+msgstr "Etapa RMA no válida. Actual: %(current)s, se esperaba una de: %(expected)s"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__write_uid
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__write_uid
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__write_date
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__write_date
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_stock_lot
+msgid "Lot/Serial"
+msgstr "Lote/Serial"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_my_home_troc_support
+msgid "Manage break/fix tickets and redeploy equipment"
+msgstr "Gestionar tickets break/fix y redesplegar equipos"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_helpdesk_ticket_form_troc
+msgid "Mark Ready"
+msgstr "Marcar listo"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_helpdesk_ticket_form_troc
+msgid "Mark Received"
+msgstr "Marcar recibido"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Missing serial or store location for return picking."
+msgstr "Falta el serial o la ubicación de tienda para la devolución."
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_equipment_page
+msgid "My RMA Requests"
+msgstr "Mis solicitudes RMA"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__name
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__new
+msgid "New"
+msgstr "Nuevo"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_failure_type__no_power
+msgid "No Power"
+msgstr "Sin energía"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/my_rma_list/my_rma_list.js:0
+msgid "No RMA requests yet."
+msgstr "Aún no hay solicitudes RMA."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "No equipment assigned to your store."
+msgstr "No hay equipos asignados a tu tienda."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "No open RMA tickets."
+msgstr "No hay tickets RMA abiertos."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/stock_picking.py:0
+msgid ""
+"No warehouse found for company \"%(company)s\". Configure Inventory before "
+"deploying equipment."
+msgstr ""
+"No se encontró almacén para la compañía \"%(company)s\". Configura Inventario antes de "
+"desplegar equipos."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "Open RMA:"
+msgstr "RMA abierto:"
+
+#. module: troc_field_equipment
+#: model:res.groups,name:troc_field_equipment.group_troc_manager
+msgid "Operations Manager"
+msgstr "Responsable de operaciones"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_failure_type__other
+msgid "Other"
+msgstr "Otro"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__partner_id
+msgid "Partner"
+msgstr "Contacto"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_program_id
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__program_id
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__program_id
+msgid "Program"
+msgstr "Programa"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_troc_retail_program_form
+msgid "Program name"
+msgstr "Nombre del programa"
+
+#. module: troc_field_equipment
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_programs
+msgid "Programs"
+msgstr "Programas"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_stock_lot_form_troc
+msgid "RMA"
+msgstr "RMA"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_rma_stage
+msgid "RMA Stage"
+msgstr "Etapa RMA"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_breadcrumbs_troc
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_my_home_troc_support
+msgid "RMA Support"
+msgstr "Soporte RMA"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_support_page
+msgid "RMA Support Queue"
+msgstr "Cola de soporte RMA"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_picking__troc_helpdesk_ticket_id
+msgid "RMA Ticket"
+msgstr "Ticket RMA"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/stock_lot.py:0
+#: model:ir.actions.act_window,name:troc_field_equipment.action_troc_rma_tickets
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_lot__troc_ticket_ids
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_rma
+msgid "RMA Tickets"
+msgstr "Tickets RMA"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "RMA submitted successfully."
+msgstr "RMA enviado correctamente."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "RMA: %s"
+msgstr "RMA: %s"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__ready
+msgid "Ready"
+msgstr "Listo"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_lot__troc_equipment_state__ready
+msgid "Ready for Redeploy"
+msgstr "Listo para redespliegue"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_picking__troc_picking_kind__repair_in
+msgid "Receive at Repair"
+msgstr "Recibir en reparación"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__received
+msgid "Received"
+msgstr "Recibido"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_picking__troc_picking_kind__redeploy
+msgid "Redeploy"
+msgstr "Redesplegar"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Redeploy Equipment"
+msgstr "Redesplegar equipo"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Redeploy failed."
+msgstr "El redespliegue falló."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Redeploy picking created: %s → Store #%s"
+msgstr "Transferencia de redespliegue creada: %s → Tienda #%s"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__redeployed
+msgid "Redeployed"
+msgstr "Redesplegado"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js:0
+msgid "Report Issue"
+msgstr "Reportar problema"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Report Issue — %s"
+msgstr "Reportar problema — %s"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_lot__troc_program_id
+msgid "Retail Program"
+msgstr "Programa retail"
+
+#. module: troc_field_equipment
+#: model:ir.actions.act_window,name:troc_field_equipment.action_troc_retail_program
+msgid "Retail Programs"
+msgstr "Programas retail"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__retailer
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__retailer
+msgid "Retailer"
+msgstr "Minorista"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__stock_picking__troc_picking_kind__return
+msgid "Return"
+msgstr "Devolución"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Return picking created: %s"
+msgstr "Transferencia de devolución creada: %s"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_failure_type__screen
+msgid "Screen Issue"
+msgstr "Problema de pantalla"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+msgid "Select a target store."
+msgstr "Selecciona una tienda destino."
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_lot_name
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__lot_id
+msgid "Serial Number"
+msgstr "Número de serial"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Serial:"
+msgstr "Serial:"
+
+#. module: troc_field_equipment
+#: model:product.template,name:troc_field_equipment.product_kiosk_x1_product_template
+msgid "Smart Kiosk Unit X1"
+msgstr "Unidad Kiosco Inteligente X1"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+msgid "Stage:"
+msgstr "Etapa:"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_helpdesk_ticket_form_troc
+msgid "Start Repair"
+msgstr "Iniciar reparación"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__state
+msgid "State"
+msgstr "Estado"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__stock_location_id
+msgid "Stock Location"
+msgstr "Ubicación de stock"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_picking_ids
+msgid "Stock Transfers"
+msgstr "Transferencias de stock"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_store_id
+msgid "Store"
+msgstr "Tienda"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__store_count
+msgid "Store Count"
+msgstr "Cantidad de tiendas"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_store__store_number
+msgid "Store Number"
+msgstr "Número de tienda"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/wizard/troc_deploy_wizard.py:0
+msgid "Store has no stock location configured."
+msgstr "La tienda no tiene ubicación de stock configurada."
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/support_rma_board/support_rma_board.js:0
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_equipment_page
+msgid "Store:"
+msgstr "Tienda:"
+
+#. module: troc_field_equipment
+#: model:ir.actions.act_window,name:troc_field_equipment.action_troc_store
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__store_ids
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_stores
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_troc_retail_program_form
+msgid "Stores"
+msgstr "Tiendas"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js:0
+msgid "Submit RMA"
+msgstr "Enviar RMA"
+
+#. module: troc_field_equipment
+#: model:res.groups,name:troc_field_equipment.group_troc_support
+msgid "Support Technician"
+msgstr "Técnico de soporte"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_stock_lot_form_troc
+msgid "T-ROC Field Equipment"
+msgstr "Equipos de campo T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.module.category,name:troc_field_equipment.module_category_troc_field
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_root
+msgid "T-ROC Field Ops"
+msgstr "Operaciones de campo T-ROC"
+
+#. module: troc_field_equipment
+#: model:helpdesk.team,name:troc_field_equipment.helpdesk_team_troc
+msgid "T-ROC Field Support"
+msgstr "Soporte de campo T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_troc_retail_program
+msgid "T-ROC Retail Program"
+msgstr "Programa retail T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_troc_store
+msgid "T-ROC Retail Store"
+msgstr "Tienda retail T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_res_users__troc_store_id
+msgid "T-ROC Store"
+msgstr "Tienda T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_res_users__troc_is_support
+msgid "T-ROC Support User"
+msgstr "Usuario de soporte T-ROC"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js:0
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_deploy_wizard__store_id
+msgid "Target Store"
+msgstr "Tienda destino"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Target store has no stock location."
+msgstr "La tienda destino no tiene ubicación de stock."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Target store not found."
+msgstr "Tienda destino no encontrada."
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_stock_picking
+msgid "Transfer"
+msgstr "Transferencia"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/stock_lot.py:0
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_helpdesk_ticket_form_troc
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_stock_lot_form_troc
+msgid "Transfers"
+msgstr "Transferencias"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_failure_type
+msgid "Troc Failure Type"
+msgstr "Tipo de falla T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_is_rma
+msgid "Troc Is Rma"
+msgstr "Es RMA T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_picking_count
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_lot__troc_picking_count
+msgid "Troc Picking Count"
+msgstr "Cantidad de transferencias T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_picking__troc_picking_kind
+msgid "Troc Picking Kind"
+msgstr "Tipo de transferencia T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_redeploy_picking_id
+msgid "Troc Redeploy Picking"
+msgstr "Transferencia de redespliegue T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_helpdesk_ticket__troc_return_picking_id
+msgid "Troc Return Picking"
+msgstr "Transferencia de devolución T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_lot__troc_ticket_count
+msgid "Troc Ticket Count"
+msgstr "Cantidad de tickets T-ROC"
+
+#. module: troc_field_equipment
+#. odoo-javascript
+#: code:addons/troc_field_equipment/static/src/components/troc_utils.js:0
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__helpdesk_ticket__troc_rma_stage__under_repair
+msgid "Under Repair"
+msgstr "En reparación"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,help:troc_field_equipment.field_helpdesk_ticket__troc_lot_name
+msgid "Unique Lot/Serial Number"
+msgstr "Número de lote/serial único"
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_res_users
+#: model:res.groups,name:troc_field_equipment.group_troc_user
+msgid "User"
+msgstr "Usuario"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.portal_my_home_troc_equipment
+msgid "View kiosks at your store and report RMA issues"
+msgstr "Ver kioscos en tu tienda y reportar problemas RMA"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/stock_picking.py:0
+msgid "Warehouse \"%(warehouse)s\" has no internal transfer operation type."
+msgstr "El almacén \"%(warehouse)s\" no tiene tipo de operación de transferencia interna."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "You can only report issues for equipment at your store."
+msgstr "Solo puedes reportar problemas de equipos en tu tienda."
+
+#. module: troc_field_equipment
+#: model:ir.model,name:troc_field_equipment.model_troc_field_ops_profile
+msgid "T-ROC Field Ops Profile"
+msgstr "Perfil de operaciones de campo T-ROC"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_field_ops_profile__name
+msgid "Name"
+msgstr "Nombre"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_field_ops_profile__warehouse_id
+msgid "Field Ops Warehouse"
+msgstr "Almacén de operaciones de campo"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_field_ops_profile__helpdesk_team_id
+msgid "Helpdesk Team"
+msgstr "Equipo de helpdesk"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_field_ops_profile__state
+msgid "State"
+msgstr "Estado"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__troc_field_ops_profile__state__draft
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields.selection,name:troc_field_equipment.selection__troc_field_ops_profile__state__ready
+msgid "Ready"
+msgstr "Listo"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_troc_retail_program__field_ops_profile_id
+msgid "Field Ops Profile"
+msgstr "Perfil de operaciones de campo"
+
+#. module: troc_field_equipment
+#: model:ir.actions.act_window,name:troc_field_equipment.action_troc_field_ops_profile
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_field_ops_profiles
+msgid "Field Ops Profiles"
+msgstr "Perfiles de operaciones de campo"
+
+#. module: troc_field_equipment
+#: model:ir.model.fields,field_description:troc_field_equipment.field_stock_warehouse__troc_is_field_ops
+msgid "T-ROC Field Ops"
+msgstr "Operaciones de campo T-ROC"
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/troc_field_ops_profile.py:0
+msgid "A ready field ops profile is required. Create one in T-ROC Field Ops → Configuration → Field Ops Profiles before operating."
+msgstr "Se requiere un perfil de operaciones de campo listo. Créalo en Operaciones de campo T-ROC → Configuración → Perfiles de operaciones de campo antes de operar."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/troc_retail_program.py:0
+msgid "Cannot activate program \"%(name)s\" without a ready field ops profile."
+msgstr "No se puede activar el programa \"%(name)s\" sin un perfil de operaciones de campo listo."
+
+#. module: troc_field_equipment
+#. odoo-python
+#: code:addons/troc_field_equipment/models/helpdesk_ticket.py:0
+msgid "Equipment must be assigned to a store to open an RMA."
+msgstr "El equipo debe estar asignado a una tienda para abrir un RMA."
+
+#. module: troc_field_equipment
+#: model:ir.ui.menu,name:troc_field_equipment.menu_troc_configuration
+msgid "Configuration"
+msgstr "Configuración"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_troc_field_ops_profile_form
+msgid "Field ops profile name"
+msgstr "Nombre del perfil de operaciones de campo"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_company_form_troc
+msgid "Field Ops Profile"
+msgstr "Perfil de operaciones de campo"
+
+#. module: troc_field_equipment
+#: model_terms:ir.ui.view,arch_db:troc_field_equipment.view_warehouse_form_troc
+msgid "T-ROC Field Ops"
+msgstr "Operaciones de campo T-ROC"
+

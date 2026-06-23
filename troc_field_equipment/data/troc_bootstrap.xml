@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="product_kiosk_x1" model="product.product">
+        <field name="name">Smart Kiosk Unit X1</field>
+        <field name="type">consu</field>
+        <field name="is_storable" eval="True"/>
+        <field name="tracking">serial</field>
+        <field name="list_price">2500.0</field>
+    </record>
+
+    <record id="program_tcl_walmart" model="troc.retail.program">
+        <field name="name">TCL Mobile @ Walmart Q2</field>
+        <field name="brand">TCL Mobile</field>
+        <field name="retailer">Walmart</field>
+        <field name="state">active</field>
+    </record>
+
+    <record id="store_474" model="troc.store">
+        <field name="name">Walmart Supercenter Dallas</field>
+        <field name="store_number">474</field>
+        <field name="program_id" ref="program_tcl_walmart"/>
+    </record>
+
+    <record id="store_1201" model="troc.store">
+        <field name="name">Walmart Supercenter Houston</field>
+        <field name="store_number">1201</field>
+        <field name="program_id" ref="program_tcl_walmart"/>
+    </record>
+
+    <record id="store_892" model="troc.store">
+        <field name="name">Walmart Supercenter Austin</field>
+        <field name="store_number">892</field>
+        <field name="program_id" ref="program_tcl_walmart"/>
+    </record>
+
+    <record id="lot_sn_tcl_001" model="stock.lot">
+        <field name="name">SN-TCL-001</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_002" model="stock.lot">
+        <field name="name">SN-TCL-002</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_003" model="stock.lot">
+        <field name="name">SN-TCL-003</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_004" model="stock.lot">
+        <field name="name">SN-TCL-004</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+    <record id="lot_sn_tcl_005" model="stock.lot">
+        <field name="name">SN-TCL-005</field>
+        <field name="product_id" ref="product_kiosk_x1"/>
+        <field name="company_id" ref="base.main_company"/>
+    </record>
+
+    <function model="troc.store" name="_load_demo_inventory"/>
+</odoo>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_warehouse_form_troc" model="ir.ui.view">
+        <field name="name">stock.warehouse.form.troc</field>
+        <field name="model">stock.warehouse</field>
+        <field name="inherit_id" ref="stock.view_warehouse"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="T-ROC Field Ops" name="troc_field_ops" invisible="not troc_is_field_ops">
+                    <group>
+                        <field name="troc_is_field_ops" readonly="1"/>
+                        <field name="troc_stores_parent_location_id"/>
+                        <field name="troc_transit_location_id"/>
+                        <field name="troc_repair_location_id"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.MyRmaList">
+        <div class="o_tse_my_rma_list">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="mb-0" t-esc="sectionTitle"/>
+                <button type="button" class="btn btn-sm btn-outline-secondary"
+                        t-att-disabled="refresh.state.refreshing"
+                        t-on-click="refresh.refresh">
+                    <i class="fa fa-refresh"/>
+                </button>
+            </div>
+            <TrocLoading t-if="state.loading" skeleton="true"/>
+            <TrocEmptyState t-elif="!state.tickets.length"
+                            title="emptyTitle"
+                            message="emptyMessage"/>
+            <div t-else="" class="o_tse_ticket_list">
+                <button t-foreach="state.tickets" t-as="ticket" t-key="ticket.id"
+                        type="button"
+                        class="o_tse_card d-flex justify-content-between align-items-center"
+                        t-on-click="() => this.selectTicket(ticket)">
+                    <div>
+                        <strong t-esc="ticket.name"/>
+                        <div class="small text-muted">
+                            <t t-esc="ticket.lot_name"/> · <t t-esc="failureLabel(ticket)"/>
+                        </div>
+                    </div>
+                    <TrocStatusChip label="stageLabel(ticket)"
+                                    variant="ticket.stage"
+                                    kind="'stage'"/>
+                </button>
+            </div>
+        </div>
+    </t>
+</templates>

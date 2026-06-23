@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.TrocStatusChip">
+        <span t-att-class="chipClass" t-esc="props.label"/>
+    </t>
+</templates>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.AmbassadorApp">
+        <div class="o_tse_ambassador_app">
+            <t t-if="props.detail">
+                <EquipmentDetail t-if="props.detail.type === 'equipment'"
+                                 lotId="props.detail.id"
+                                 onBack.bind="props.onBack"
+                                 onOpenRma.bind="props.onOpenRma"/>
+                <RmaDetail t-elif="props.detail.type === 'rma'"
+                           ticketId="props.detail.id"
+                           role="props.role"
+                           onBack.bind="props.onBack"
+                           onAction.bind="props.onRmaRefresh"/>
+            </t>
+            <t t-else="">
+                <HomeDashboard t-if="props.activeTab === 'home'"
+                               role="props.role"
+                               onNavigate.bind="props.onNavigate"/>
+                <EquipmentDashboard t-elif="props.activeTab === 'equipment'"
+                                    onSelect.bind="props.onOpenEquipment"
+                                    onRmaRefresh.bind="props.onRmaRefresh"/>
+                <MyRmaList t-elif="props.activeTab === 'rmas'"
+                           onSelect.bind="props.onOpenRma"
+                           onRmaRefresh.bind="props.onRmaRefresh"/>
+            </t>
+        </div>
+    </t>
+</templates>

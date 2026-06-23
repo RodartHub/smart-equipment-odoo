@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.TrocEmptyState">
+        <div class="o_tse_empty_state">
+            <div t-if="props.icon" class="o_tse_empty_state__icon" t-esc="props.icon"/>
+            <div class="o_tse_empty_state__title" t-esc="props.title"/>
+            <p t-if="props.message" t-esc="props.message"/>
+        </div>
+    </t>
+</templates>

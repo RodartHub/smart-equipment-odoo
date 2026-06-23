@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="theme_smart_equipment.primary_variables_scss" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.primary_variables_scss</field>
+    <field name="name">Primary variables SCSS</field>
+    <field name="bundle">web._assets_primary_variables</field>
+    <field name="path">theme_smart_equipment/static/src/scss/primary_variables.scss</field>
+</record>
+
+<record id="theme_smart_equipment.bootstrap_overridden_scss" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.bootstrap_overridden_scss</field>
+    <field name="name">Bootstrap overridden SCSS</field>
+    <field name="bundle">web._assets_frontend_helpers</field>
+    <field name="directive">prepend</field>
+    <field name="path">theme_smart_equipment/static/src/scss/bootstrap_overridden.scss</field>
+</record>
+
+<record id="theme_smart_equipment.portal_scss" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.portal_scss</field>
+    <field name="name">Portal SCSS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/scss/portal.scss</field>
+</record>
+
+<record id="theme_smart_equipment.use_color_scheme_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.use_color_scheme_js</field>
+    <field name="name">Color scheme hook</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/hooks/use_color_scheme.js</field>
+</record>
+
+<record id="theme_smart_equipment.troc_utils_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_utils_js</field>
+    <field name="name">T-ROC utils</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_utils.js</field>
+</record>
+
+<record id="theme_smart_equipment.troc_status_chip_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_status_chip_js</field>
+    <field name="name">Status chip JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_status_chip/troc_status_chip.js</field>
+</record>
+<record id="theme_smart_equipment.troc_status_chip_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_status_chip_xml</field>
+    <field name="name">Status chip XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_status_chip/troc_status_chip.xml</field>
+</record>
+
+<record id="theme_smart_equipment.troc_card_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_card_js</field>
+    <field name="name">Card JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_card/troc_card.js</field>
+</record>
+<record id="theme_smart_equipment.troc_card_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_card_xml</field>
+    <field name="name">Card XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_card/troc_card.xml</field>
+</record>
+
+<record id="theme_smart_equipment.troc_empty_state_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_empty_state_js</field>
+    <field name="name">Empty state JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_empty_state/troc_empty_state.js</field>
+</record>
+<record id="theme_smart_equipment.troc_empty_state_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_empty_state_xml</field>
+    <field name="name">Empty state XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_empty_state/troc_empty_state.xml</field>
+</record>
+
+<record id="theme_smart_equipment.troc_loading_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_loading_js</field>
+    <field name="name">Loading JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_loading/troc_loading.js</field>
+</record>
+<record id="theme_smart_equipment.troc_loading_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.troc_loading_xml</field>
+    <field name="name">Loading XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/troc_loading/troc_loading.xml</field>
+</record>
+
+<record id="theme_smart_equipment.theme_controls_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.theme_controls_js</field>
+    <field name="name">Theme controls JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/theme_controls/theme_controls.js</field>
+</record>
+<record id="theme_smart_equipment.theme_controls_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.theme_controls_xml</field>
+    <field name="name">Theme controls XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/theme_controls/theme_controls.xml</field>
+</record>
+
+<record id="theme_smart_equipment.equipment_dashboard_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.equipment_dashboard_js</field>
+    <field name="name">Equipment dashboard JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/equipment_dashboard/equipment_dashboard.js</field>
+</record>
+<record id="theme_smart_equipment.equipment_dashboard_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.equipment_dashboard_xml</field>
+    <field name="name">Equipment dashboard XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/equipment_dashboard/equipment_dashboard.xml</field>
+</record>
+
+<record id="theme_smart_equipment.my_rma_list_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.my_rma_list_js</field>
+    <field name="name">My RMA list JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/my_rma_list/my_rma_list.js</field>
+</record>
+<record id="theme_smart_equipment.my_rma_list_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.my_rma_list_xml</field>
+    <field name="name">My RMA list XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/my_rma_list/my_rma_list.xml</field>
+</record>
+
+<record id="theme_smart_equipment.rma_report_dialog_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.rma_report_dialog_js</field>
+    <field name="name">RMA report dialog JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.js</field>
+</record>
+<record id="theme_smart_equipment.rma_report_dialog_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.rma_report_dialog_xml</field>
+    <field name="name">RMA report dialog XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/rma_report_dialog/rma_report_dialog.xml</field>
+</record>
+
+<record id="theme_smart_equipment.support_rma_board_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.support_rma_board_js</field>
+    <field name="name">Support RMA board JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.js</field>
+</record>
+<record id="theme_smart_equipment.support_rma_board_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.support_rma_board_xml</field>
+    <field name="name">Support RMA board XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/support_rma_board/support_rma_board.xml</field>
+</record>
+
+<record id="theme_smart_equipment.redeploy_wizard_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.redeploy_wizard_js</field>
+    <field name="name">Redeploy wizard JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.js</field>
+</record>
+<record id="theme_smart_equipment.redeploy_wizard_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.redeploy_wizard_xml</field>
+    <field name="name">Redeploy wizard XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/redeploy_wizard/redeploy_wizard.xml</field>
+</record>
+
+<record id="theme_smart_equipment.ambassador_app_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.ambassador_app_js</field>
+    <field name="name">Ambassador app JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/ambassador_app/ambassador_app.js</field>
+</record>
+<record id="theme_smart_equipment.ambassador_app_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.ambassador_app_xml</field>
+    <field name="name">Ambassador app XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/ambassador_app/ambassador_app.xml</field>
+</record>
+
+<record id="theme_smart_equipment.support_app_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.support_app_js</field>
+    <field name="name">Support app JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/support_app/support_app.js</field>
+</record>
+<record id="theme_smart_equipment.support_app_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.support_app_xml</field>
+    <field name="name">Support app XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/support_app/support_app.xml</field>
+</record>
+
+<record id="theme_smart_equipment.app_shell_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.app_shell_js</field>
+    <field name="name">App shell JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/app_shell/app_shell.js</field>
+</record>
+<record id="theme_smart_equipment.app_shell_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.app_shell_xml</field>
+    <field name="name">App shell XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/app_shell/app_shell.xml</field>
+</record>
+
+<record id="theme_smart_equipment.use_portal_nav_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.use_portal_nav_js</field>
+    <field name="name">Portal nav hook</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/hooks/use_portal_nav.js</field>
+</record>
+<record id="theme_smart_equipment.use_portal_refresh_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.use_portal_refresh_js</field>
+    <field name="name">Portal refresh hook</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/hooks/use_portal_refresh.js</field>
+</record>
+
+<record id="theme_smart_equipment.portal_nav_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.portal_nav_js</field>
+    <field name="name">Portal nav JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/portal_nav/portal_nav.js</field>
+</record>
+<record id="theme_smart_equipment.portal_nav_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.portal_nav_xml</field>
+    <field name="name">Portal nav XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/portal_nav/portal_nav.xml</field>
+</record>
+
+<record id="theme_smart_equipment.user_menu_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.user_menu_js</field>
+    <field name="name">User menu JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/user_menu/user_menu.js</field>
+</record>
+<record id="theme_smart_equipment.user_menu_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.user_menu_xml</field>
+    <field name="name">User menu XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/user_menu/user_menu.xml</field>
+</record>
+
+<record id="theme_smart_equipment.portal_search_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.portal_search_js</field>
+    <field name="name">Portal search JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/portal_search/portal_search.js</field>
+</record>
+<record id="theme_smart_equipment.portal_search_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.portal_search_xml</field>
+    <field name="name">Portal search XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/portal_search/portal_search.xml</field>
+</record>
+
+<record id="theme_smart_equipment.offline_banner_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.offline_banner_js</field>
+    <field name="name">Offline banner JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/offline_banner/offline_banner.js</field>
+</record>
+<record id="theme_smart_equipment.offline_banner_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.offline_banner_xml</field>
+    <field name="name">Offline banner XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/offline_banner/offline_banner.xml</field>
+</record>
+
+<record id="theme_smart_equipment.home_dashboard_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.home_dashboard_js</field>
+    <field name="name">Home dashboard JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.js</field>
+</record>
+<record id="theme_smart_equipment.home_dashboard_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.home_dashboard_xml</field>
+    <field name="name">Home dashboard XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/home_dashboard/home_dashboard.xml</field>
+</record>
+
+<record id="theme_smart_equipment.equipment_detail_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.equipment_detail_js</field>
+    <field name="name">Equipment detail JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/equipment_detail/equipment_detail.js</field>
+</record>
+<record id="theme_smart_equipment.equipment_detail_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.equipment_detail_xml</field>
+    <field name="name">Equipment detail XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/equipment_detail/equipment_detail.xml</field>
+</record>
+
+<record id="theme_smart_equipment.rma_detail_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.rma_detail_js</field>
+    <field name="name">RMA detail JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/rma_detail/rma_detail.js</field>
+</record>
+<record id="theme_smart_equipment.rma_detail_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.rma_detail_xml</field>
+    <field name="name">RMA detail XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/rma_detail/rma_detail.xml</field>
+</record>
+
+<record id="theme_smart_equipment.confirm_dialog_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.confirm_dialog_js</field>
+    <field name="name">Confirm dialog JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/confirm_dialog/confirm_dialog.js</field>
+</record>
+<record id="theme_smart_equipment.confirm_dialog_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.confirm_dialog_xml</field>
+    <field name="name">Confirm dialog XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/confirm_dialog/confirm_dialog.xml</field>
+</record>
+
+<record id="theme_smart_equipment.closed_rma_list_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.closed_rma_list_js</field>
+    <field name="name">Closed RMA list JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/closed_rma_list/closed_rma_list.js</field>
+</record>
+<record id="theme_smart_equipment.closed_rma_list_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.closed_rma_list_xml</field>
+    <field name="name">Closed RMA list XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/closed_rma_list/closed_rma_list.xml</field>
+</record>
+
+<record id="theme_smart_equipment.support_kanban_js" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.support_kanban_js</field>
+    <field name="name">Support kanban JS</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/support_kanban/support_kanban.js</field>
+</record>
+<record id="theme_smart_equipment.support_kanban_xml" model="theme.ir.asset">
+    <field name="key">theme_smart_equipment.support_kanban_xml</field>
+    <field name="name">Support kanban XML</field>
+    <field name="bundle">web.assets_frontend</field>
+    <field name="path">theme_smart_equipment/static/src/components/support_kanban/support_kanban.xml</field>
+</record>
+
+</odoo>

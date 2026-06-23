@@ -1,0 +1,20 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_troc_field_ops_profile_manager,troc.field.ops.profile manager,model_troc_field_ops_profile,troc_field_equipment.group_troc_manager,1,1,1,1
+access_troc_field_ops_profile_user,troc.field.ops.profile user,model_troc_field_ops_profile,troc_field_equipment.group_troc_user,1,0,0,0
+access_troc_program_user,troc.retail.program user,model_troc_retail_program,troc_field_equipment.group_troc_user,1,0,0,0
+access_troc_program_manager,troc.retail.program manager,model_troc_retail_program,troc_field_equipment.group_troc_manager,1,1,1,1
+access_troc_store_user,troc.store user,model_troc_store,troc_field_equipment.group_troc_user,1,0,0,0
+access_troc_store_manager,troc.store manager,model_troc_store,troc_field_equipment.group_troc_manager,1,1,1,1
+access_troc_program_ambassador,troc.retail.program ambassador,model_troc_retail_program,troc_field_equipment.group_troc_ambassador,1,0,0,0
+access_troc_store_ambassador,troc.store ambassador,model_troc_store,troc_field_equipment.group_troc_ambassador,1,0,0,0
+access_troc_store_support,troc.store support,model_troc_store,troc_field_equipment.group_troc_support,1,0,0,0
+access_troc_program_support,troc.retail.program support,model_troc_retail_program,troc_field_equipment.group_troc_support,1,0,0,0
+access_troc_deploy_wizard,troc.deploy.wizard,model_troc_deploy_wizard,troc_field_equipment.group_troc_manager,1,1,1,1
+access_stock_lot_ambassador,stock.lot ambassador,stock.model_stock_lot,troc_field_equipment.group_troc_ambassador,1,0,0,0
+access_stock_lot_support,stock.lot support,stock.model_stock_lot,troc_field_equipment.group_troc_support,1,0,0,0
+access_helpdesk_ticket_ambassador,helpdesk.ticket ambassador,helpdesk.model_helpdesk_ticket,troc_field_equipment.group_troc_ambassador,1,0,1,0
+access_helpdesk_ticket_support,helpdesk.ticket support,helpdesk.model_helpdesk_ticket,troc_field_equipment.group_troc_support,1,1,1,0
+access_stock_picking_support,stock.picking support,stock.model_stock_picking,troc_field_equipment.group_troc_support,1,1,1,0
+access_stock_location_support,stock.location support,stock.model_stock_location,troc_field_equipment.group_troc_support,1,0,0,0
+access_stock_move_support,stock.move support,stock.model_stock_move,troc_field_equipment.group_troc_support,1,1,1,0
+access_stock_picking_type_support,stock.picking.type support,stock.model_stock_picking_type,troc_field_equipment.group_troc_support,1,0,0,0

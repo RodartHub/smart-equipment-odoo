@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_stock_lot_form_troc" model="ir.ui.view">
+        <field name="name">stock.lot.form.troc</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_form"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="action_view_troc_tickets" type="object"
+                        class="oe_stat_button" icon="fa-life-ring"
+                        invisible="troc_ticket_count == 0">
+                    <field name="troc_ticket_count" widget="statinfo" string="RMA"/>
+                </button>
+                <button name="action_view_troc_pickings" type="object"
+                        class="oe_stat_button" icon="fa-truck"
+                        invisible="troc_picking_count == 0">
+                    <field name="troc_picking_count" widget="statinfo" string="Transfers"/>
+                </button>
+            </div>
+            <group position="after">
+                <group string="T-ROC Field Equipment" name="troc_equipment">
+                    <field name="troc_program_id"/>
+                    <field name="troc_current_store_id"/>
+                    <field name="troc_equipment_state" widget="badge"/>
+                </group>
+            </group>
+        </field>
+    </record>
+
+    <record id="view_stock_lot_tree_troc" model="ir.ui.view">
+        <field name="name">stock.lot.tree.troc</field>
+        <field name="model">stock.lot</field>
+        <field name="inherit_id" ref="stock.view_production_lot_tree"/>
+        <field name="arch" type="xml">
+            <field name="product_id" position="after">
+                <field name="troc_program_id" optional="show"/>
+                <field name="troc_current_store_id" optional="show"/>
+                <field name="troc_equipment_state" optional="show" widget="badge"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="action_troc_equipment" model="ir.actions.act_window">
+        <field name="name">Field Equipment</field>
+        <field name="res_model">stock.lot</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('troc_program_id', '!=', False)]</field>
+        <field name="context">{}</field>
+    </record>
+</odoo>

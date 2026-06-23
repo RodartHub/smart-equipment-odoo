@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="theme_smart_equipment.EquipmentDashboard">
+        <div class="o_tse_equipment_dashboard">
+            <div class="d-flex justify-content-end mb-2">
+                <button type="button" class="btn btn-sm btn-outline-secondary"
+                        t-att-disabled="refresh.state.refreshing"
+                        t-on-click="refresh.refresh">
+                    <i class="fa fa-refresh"/>
+                </button>
+            </div>
+            <TrocLoading t-if="state.loading" skeleton="true"/>
+            <TrocEmptyState t-elif="!state.equipment.length"
+                            title="emptyTitle"
+                            message="emptyMessage"
+                            icon="'📦'"/>
+            <div t-else="" class="o_tse_equipment_grid">
+                <div t-foreach="state.equipment" t-as="item" t-key="item.id">
+                    <div class="o_tse_card o_tse_card--clickable" t-on-click="() => this.selectEquipment(item)">
+                        <strong class="d-block mb-2" t-esc="item.name"/>
+                        <p class="mb-2">
+                            <TrocStatusChip label="stateLabel(item)"
+                                            variant="item.state"
+                                            kind="'state'"/>
+                        </p>
+                        <p t-if="item.program" class="text-muted small mb-2" t-esc="item.program"/>
+                        <p t-if="item.open_rma" class="small mb-2" style="color: var(--tse-color-warning);">
+                            <t t-esc="openRmaLabel"/>
+                            <t t-esc="openRmaStageLabel(item.open_rma)"/>
+                        </p>
+                        <button type="button" class="btn btn-sm btn-primary"
+                                t-att-disabled="item.open_rma"
+                                t-on-click="(ev) => this.openReportDialog(ev, item)"
+                                t-esc="reportIssueLabel"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </t>
+</templates>
